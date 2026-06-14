@@ -1,0 +1,121 @@
+branch_id,branch_name,address,city,region,zip_code,phone,email,opening_hours,established_date,capacity,status
+1,Maktaba ya Mwanza,"Nyumba 141, Independence Avenue",Mjini,Tabora,39256,+255 75 854 204,maktaba1@smartlibrary.go.tz,8:00AM-4:00PM,1968-10-19,79397,Active
+2,Maktaba ya Taifa,"Nyumba 309, Tandamti Street",Kinondoni,Dar es Salaam,83563,+255 76 833 765,maktaba2@smartlibrary.go.tz,8:00AM-4:00PM,1998-08-21,30893,Active
+3,Maktaba ya Mtwara,"House 358, Malindi Street",Moshi Mjini,Kilimanjaro,54597,+255 77 259 320,maktaba3@smartlibrary.go.tz,8:30AM-5:30PM,1970-03-04,14156,Active
+4,Maktaba ya Chuo Kikuu,"Nyumba 136, Vuga Street",Mjini,Kigoma,70217,+255 67 227 487,maktaba4@smartlibrary.go.tz,8:00AM-6:00PM,2010-07-12,40427,Active
+5,Maktaba ya Kipawa,"Nyumba 99, Jamhuri Street",Mjini,Singida,19116,+255 71 777 333,maktaba5@smartlibrary.go.tz,8:30AM-5:30PM,1968-02-28,32512,Active
+6,Maktaba ya Iringa,"Nyumba 428, Mansfield Street",Mjini,Lindi,31319,+255 78 463 314,maktaba6@smartlibrary.go.tz,8:30AM-5:30PM,2023-12-19,11358,Active
+7,Maktaba ya Bukoba,"Nyumba 237, Mapinduzi Road",Mvomero,Morogoro,45382,+255 69 804 670,maktaba7@smartlibrary.go.tz,9:00AM-8:00PM,2022-06-03,44504,Active
+8,Maktaba ya Tanga,"Nyumba 17, Morogoro Road",Mjini,Simiyu,62581,+255 77 167 316,maktaba8@smartlibrary.go.tz,8:00AM-4:00PM,1989-03-26,29869,Active
+9,Maktaba ya Tegeta,"Nyumba 136, Rubya Road",Mjini,Lindi,42325,+255 61 674 651,maktaba9@smartlibrary.go.tz,8:30AM-5:30PM,2013-06-12,58155,Active
+10,Maktaba ya Njombe,"Nyumba 71, Tazara Road",Mjini,Lindi,74686,+255 74 873 148,maktaba10@smartlibrary.go.tz,8:00AM-6:00PM,1974-09-18,22969,Active
+11,Maktaba ya Rukwa,"Nyumba 196, Nelson Mandela Road",Mjini,Mara,71348,+255 67 357 666,maktaba11@smartlibrary.go.tz,8:00AM-6:00PM,2022-01-12,17014,Active
+12,Maktaba ya Zanzibar,"Nyumba 329, Malindi Street",Mjini,Ruvuma,24621,+255 77 545 261,maktaba12@smartlibrary.go.tz,7:30AM-9:00PM,1961-04-17,36522,Closed
+13,Maktaba ya Kagera,"House 55, Mirambo Street",Mjini,Simiyu,49117,+255 63 754 619,maktaba13@smartlibrary.go.tz,8:00AM-4:00PM,1978-11-05,22032,Active
+14,Maktaba ya Kuu ya Dar es Salaam,"House 471, New Mkunazini Street",Mvomero,Morogoro,88504,+255 78 600 119,maktaba14@smartlibrary.go.tz,8:00AM-6:00PM,1993-07-26,42306,Active
+15,Maktaba ya Tandale,"Nyumba 249, Nkrumah Street",Paje,Zanzibar,79822,+255 62 228 231,maktaba15@smartlibrary.go.tz,7:30AM-9:00PM,2010-04-29,23643,Active
+16,Maktaba ya Katavi,"Nyumba 109, Nelson Mandela Road",Mjini,Kaskazini Pemba,36365,+255 61 419 508,maktaba16@smartlibrary.go.tz,8:30AM-5:30PM,2000-04-21,69839,Active
+17,Maktaba ya Simiyu,"Nyumba 302, Kawawa Road",Malindi,Zanzibar,40161,+255 68 325 107,maktaba17@smartlibrary.go.tz,8:00AM-6:00PM,2017-08-14,9716,Active
+18,Maktaba ya Njombe,"House 37, Ali Hassan Mwinyi Road",Mjini,Kusini Unguja,41195,+255 77 785 597,maktaba18@smartlibrary.go.tz,9:00AM-8:00PM,2009-05-18,19342,Active
+19,Maktaba ya Tabora,"House 125, Algeria Street",Mjini,Kusini Unguja,63354,+255 76 196 199,maktaba19@smartlibrary.go.tz,7:30AM-9:00PM,1992-10-14,57519,Active
+20,Maktaba ya Pemba,"Nyumba 335, Mapinduzi Road",Mjini,Kaskazini Pemba,22899,+255 71 512 845,maktaba20@smartlibrary.go.tz,8:30AM-5:30PM,1970-10-21,34591,Active
+21,Maktaba ya Dodoma,"Nyumba 94, Kenya Road",Mjini,Ruvuma,70637,+255 76 995 177,maktaba21@smartlibrary.go.tz,7:30AM-9:00PM,2010-05-17,14833,Active
+22,Maktaba ya Uyole,"Nyumba 48, Shangani Street",Mjini,Ruvuma,40982,+255 75 516 597,maktaba22@smartlibrary.go.tz,7:30AM-9:00PM,1980-03-06,54565,Under Renovation
+23,Maktaba ya Singida,"House 136, Mwalimu Nyerere Road",Mkilimomde,Morogoro,47388,+255 65 813 848,maktaba23@smartlibrary.go.tz,8:00AM-4:00PM,2020-05-19,65788,Active
+24,Maktaba ya Manzese,"House 278, Morogoro Road",Gangilonga,Iringa,51104,+255 71 151 698,maktaba24@smartlibrary.go.tz,7:30AM-9:00PM,2006-02-11,71615,Active
+25,Maktaba ya Tandale,"Nyumba 96, Mozambique Street",Mjini,Mjini Magharibi,87992,+255 74 791 982,maktaba25@smartlibrary.go.tz,9:00AM-8:00PM,1997-03-23,17713,Under Renovation
+26,Maktaba ya Pwani,"House 21, Lumumba Street",Mjini,Shinyanga,20745,+255 65 773 697,maktaba26@smartlibrary.go.tz,8:00AM-4:00PM,2007-11-26,43467,Under Renovation
+27,Maktaba ya Unguja,"Nyumba 68, Lumumba Street",Maweni,Tanga,94607,+255 77 568 423,maktaba27@smartlibrary.go.tz,8:00AM-6:00PM,1961-11-02,62068,Active
+28,Maktaba ya Njombe,"Nyumba 110, Uhuru Street",Mjini,Shinyanga,44760,+255 75 457 170,maktaba28@smartlibrary.go.tz,9:00AM-8:00PM,1994-02-25,39353,Active
+29,Maktaba ya Pemba,"House 314, Libya Street",Mjini,Kusini Pemba,79329,+255 71 783 936,maktaba29@smartlibrary.go.tz,8:00AM-4:00PM,1987-11-11,15577,Under Renovation
+30,Maktaba ya Simiyu,"House 381, Independence Avenue",Iyela,Mbeya,30374,+255 77 388 719,maktaba30@smartlibrary.go.tz,9:00AM-8:00PM,1991-10-06,28685,Active
+31,Maktaba ya Manzese,"House 129, Maktaba Street",Mjini,Kaskazini Pemba,22097,+255 69 533 949,maktaba31@smartlibrary.go.tz,8:30AM-5:30PM,1964-12-15,2464,Active
+32,Maktaba ya Kipawa,"House 283, India Street",Iyela,Mbeya,66057,+255 67 109 214,maktaba32@smartlibrary.go.tz,8:00AM-6:00PM,2022-12-30,21536,Active
+33,Maktaba ya Mtwara,"House 76, Tazara Road",Mjini,Kusini Pemba,26704,+255 71 415 473,maktaba33@smartlibrary.go.tz,8:00AM-6:00PM,1993-02-06,29535,Active
+34,Maktaba ya Lindi,"Nyumba 287, Uhuru Street",Mjini,Geita,91351,+255 61 258 342,maktaba34@smartlibrary.go.tz,9:00AM-8:00PM,1976-11-19,56040,Active
+35,Maktaba ya Unguja,"House 211, Mandela Road",Mjini,Njombe,42527,+255 77 263 906,maktaba35@smartlibrary.go.tz,8:00AM-6:00PM,1995-04-28,7075,Active
+36,Maktaba ya Morogoro,"House 180, Gizenga Street",Malindi,Zanzibar,39831,+255 76 124 775,maktaba36@smartlibrary.go.tz,9:00AM-8:00PM,1996-09-30,45025,Active
+37,Maktaba ya Segerea,"House 205, Chang'ombe Road",Elerai,Arusha,80282,+255 78 128 218,maktaba37@smartlibrary.go.tz,8:30AM-5:30PM,1977-01-08,78099,Under Renovation
+38,Maktaba ya Njiro,"House 177, Uhuru Street",Moshi Mjini,Kilimanjaro,51114,+255 65 720 623,maktaba38@smartlibrary.go.tz,8:00AM-6:00PM,1995-07-24,77574,Active
+39,Maktaba ya Katavi,"House 413, Mwalimu Nyerere Road",Mabatini,Mwanza,97900,+255 76 472 541,maktaba39@smartlibrary.go.tz,8:00AM-6:00PM,2020-08-04,45279,Active
+40,Maktaba ya Morogoro,"Nyumba 461, Vuga Street",Mjini,Geita,76469,+255 77 782 518,maktaba40@smartlibrary.go.tz,8:30AM-5:30PM,1997-02-06,40752,Active
+41,Maktaba ya Soweto,"House 347, Makongoro Road",Chongoleani,Tanga,32810,+255 68 682 408,maktaba41@smartlibrary.go.tz,7:30AM-9:00PM,2010-02-27,2053,Active
+42,Maktaba ya Tanga,"House 336, Kajificheni Street",Chongoleani,Tanga,70946,+255 66 552 791,maktaba42@smartlibrary.go.tz,9:00AM-8:00PM,2006-11-11,64021,Active
+43,Maktaba ya Kariakoo,"House 338, Kajificheni Street",Mjini,Mjini Magharibi,47196,+255 67 779 748,maktaba43@smartlibrary.go.tz,8:00AM-4:00PM,1991-01-27,14240,Active
+44,Maktaba ya Ilala,"House 116, Lumumba Street",Mjini,Simiyu,29313,+255 71 147 350,maktaba44@smartlibrary.go.tz,7:30AM-9:00PM,2015-11-04,11545,Active
+45,Maktaba ya Ukonga,"House 368, Sokoine Drive",Mjini,Kusini Unguja,60328,+255 66 509 349,maktaba45@smartlibrary.go.tz,9:00AM-8:00PM,2019-11-10,2726,Active
+46,Maktaba ya Mtwara,"House 399, New Mkunazini Street",Mjini,Kaskazini Pemba,38683,+255 75 923 812,maktaba46@smartlibrary.go.tz,8:00AM-4:00PM,2002-09-05,8582,Active
+47,Maktaba ya Singida,"Nyumba 69, Vuga Street",Mjini,Kaskazini Unguja,97500,+255 67 672 709,maktaba47@smartlibrary.go.tz,8:30AM-5:30PM,2000-09-15,68162,Active
+48,Maktaba ya Soweto,"Nyumba 82, Egypt Road",Mjini,Kaskazini Unguja,72216,+255 66 365 869,maktaba48@smartlibrary.go.tz,9:00AM-8:00PM,2018-03-17,38347,Active
+49,Maktaba ya Shinyanga,"House 141, Congo Street",Mjini,Rukwa,20155,+255 61 392 340,maktaba49@smartlibrary.go.tz,8:30AM-5:30PM,1991-02-18,43904,Active
+50,Maktaba ya Munuo - Sombetini,"Nyumba 356, Kisutu Street",Sombetini,Arusha,38043,+255 74 524 517,maktaba50@smartlibrary.go.tz,8:30AM-5:30PM,2009-09-06,63069,Active
+51,Maktaba ya Lekule - Chongoleani,"House 300, Yusuf Lule Road",Chongoleani,Tanga,85456,+255 65 588 106,maktaba51@smartlibrary.go.tz,8:30AM-5:30PM,1987-10-16,53116,Active
+52,Maktaba ya Mtoaji - Mjini,"Nyumba 383, Shangani Street",Mjini,Mjini Magharibi,89069,+255 76 599 324,maktaba52@smartlibrary.go.tz,8:30AM-5:30PM,2000-02-07,65654,Active
+53,Maktaba ya Mkapa - Mjini,"House 208, Makongoro Road",Mjini,Kagera,71261,+255 75 737 646,maktaba53@smartlibrary.go.tz,8:00AM-6:00PM,1996-05-08,79580,Active
+54,Maktaba ya Mwimbaji - Kinondoni,"Nyumba 444, Rubya Road",Kinondoni,Dar es Salaam,33819,+255 71 366 488,maktaba54@smartlibrary.go.tz,8:30AM-5:30PM,1979-12-28,61598,Active
+55,Maktaba ya Kariakoo - Mjini,"Nyumba 488, Yusuf Lule Road",Mjini,Simiyu,43065,+255 63 183 581,maktaba55@smartlibrary.go.tz,8:00AM-6:00PM,2009-05-24,8826,Closed
+56,Maktaba ya Mwakyusa - Mjini,"House 400, Lyakuti Street",Mjini,Kigoma,15276,+255 62 131 353,maktaba56@smartlibrary.go.tz,9:00AM-8:00PM,1962-10-30,21973,Active
+57,Maktaba ya Mgaza - Mjini,"Nyumba 486, Makongoro Road",Mjini,Pwani,70952,+255 61 362 885,maktaba57@smartlibrary.go.tz,8:30AM-5:30PM,1976-01-21,17012,Active
+58,Maktaba ya Mlalazi - Mazimbu,"House 476, Uhuru Street",Mazimbu,Morogoro,85470,+255 69 484 506,maktaba58@smartlibrary.go.tz,9:00AM-8:00PM,1967-10-27,79607,Active
+59,Maktaba ya Mzee - Mjini,"Nyumba 396, Lumumba Street",Mjini,Tabora,99687,+255 68 924 223,maktaba59@smartlibrary.go.tz,8:00AM-4:00PM,1964-09-07,47508,Active
+60,Maktaba ya Tandale - Mjini,"Nyumba 332, Tazara Road",Mjini,Geita,11658,+255 63 530 942,maktaba60@smartlibrary.go.tz,7:30AM-9:00PM,1970-06-21,58822,Under Renovation
+61,Maktaba ya Mwalimu - Mjini,"Nyumba 79, Shangani Street",Mjini,Tabora,33086,+255 61 634 766,maktaba61@smartlibrary.go.tz,8:30AM-5:30PM,2016-04-04,72539,Active
+62,Maktaba ya Mwamakula - Mjini,"House 304, Haile Selassie Road",Mjini,Mtwara,52245,+255 63 351 950,maktaba62@smartlibrary.go.tz,8:00AM-6:00PM,1986-01-09,61087,Active
+63,Maktaba ya Magomeni - Mjini,"House 195, Algeria Street",Mjini,Mtwara,13761,+255 66 971 432,maktaba63@smartlibrary.go.tz,9:00AM-8:00PM,2004-09-28,29802,Active
+64,Maktaba ya Zitto - Kiusa,"House 360, Mansfield Street",Kiusa,Kilimanjaro,82848,+255 71 629 295,maktaba64@smartlibrary.go.tz,8:00AM-6:00PM,1982-08-27,55271,Active
+65,Maktaba ya Mhandisi - Mjini,"House 331, Lumumba Street",Mjini,Simiyu,68743,+255 62 117 195,maktaba65@smartlibrary.go.tz,8:30AM-5:30PM,1980-11-18,55005,Active
+66,Maktaba ya Mabibo - Iringa Mjini,"Nyumba 272, Tazara Road",Iringa Mjini,Iringa,65771,+255 61 663 438,maktaba66@smartlibrary.go.tz,8:30AM-5:30PM,2001-09-16,37509,Active
+67,Maktaba ya Mshindi - Mji Mkongwe,"Nyumba 62, Mapinduzi Road",Mji Mkongwe,Zanzibar,34267,+255 76 321 856,maktaba67@smartlibrary.go.tz,7:30AM-9:00PM,1985-10-22,79278,Closed
+68,Maktaba ya Kabati - Mjini,"Nyumba 52, Nelson Mandela Road",Mjini,Rukwa,48829,+255 76 469 283,maktaba68@smartlibrary.go.tz,8:30AM-5:30PM,1962-04-09,72010,Active
+69,Maktaba ya Nkya - Nyamagana,"Nyumba 484, Egypt Road",Nyamagana,Mwanza,93606,+255 63 870 602,maktaba69@smartlibrary.go.tz,8:00AM-6:00PM,1962-02-06,77243,Active
+70,Maktaba ya Muro - Mjini,"Nyumba 495, Kenya Road",Mjini,Pwani,43092,+255 63 589 216,maktaba70@smartlibrary.go.tz,8:00AM-6:00PM,1996-12-13,66454,Active
+71,Maktaba ya MwalimuKiongozi - Mjini,"Nyumba 77, Nachingwea Street",Mjini,Tabora,49824,+255 74 354 221,maktaba71@smartlibrary.go.tz,8:00AM-4:00PM,1998-05-04,31581,Active
+72,Maktaba ya Mshauri - Mjini,"House 153, Kenya Road",Mjini,Lindi,66207,+255 77 682 735,maktaba72@smartlibrary.go.tz,8:00AM-6:00PM,2015-09-11,15006,Under Renovation
+73,Maktaba ya Matiku - Mzizima,"House 81, Maktaba Street",Mzizima,Tanga,32782,+255 67 176 260,maktaba73@smartlibrary.go.tz,8:00AM-6:00PM,1997-08-26,61048,Active
+74,Maktaba ya Mwandosya - Mjini,"Nyumba 148, Market Street",Mjini,Pwani,69510,+255 74 803 339,maktaba74@smartlibrary.go.tz,8:30AM-5:30PM,2017-01-28,79304,Active
+75,Maktaba ya Mpeli - Mjini,"Nyumba 279, Mkwepu Street",Mjini,Kaskazini Unguja,94886,+255 75 372 946,maktaba75@smartlibrary.go.tz,9:00AM-8:00PM,1967-05-29,9816,Active
+76,Maktaba ya Kabudi - Iringa Mjini,"House 472, Azania Street",Iringa Mjini,Iringa,67560,+255 74 579 805,maktaba76@smartlibrary.go.tz,8:30AM-5:30PM,2023-10-11,54757,Under Renovation
+77,Maktaba ya Mwanafunzi - Mjini,"Nyumba 42, Libya Street",Mjini,Rukwa,15224,+255 65 852 430,maktaba77@smartlibrary.go.tz,8:00AM-4:00PM,1983-06-19,5390,Active
+78,Maktaba ya Mshauri - Mjini,"House 295, Nachingwea Street",Mjini,Mjini Magharibi,12719,+255 62 788 941,maktaba78@smartlibrary.go.tz,8:30AM-5:30PM,2012-09-12,7273,Active
+79,Maktaba ya Kabwe - Boma,"House 470, Zimbabwe Street",Boma,Morogoro,33788,+255 68 546 750,maktaba79@smartlibrary.go.tz,7:30AM-9:00PM,1969-03-09,63605,Active
+80,Maktaba ya Sokoine - Mjini,"House 440, Bagamoyo Road",Mjini,Kagera,53228,+255 65 810 607,maktaba80@smartlibrary.go.tz,8:30AM-5:30PM,2020-06-11,54488,Active
+81,Maktaba ya Mlimuka - Mjini,"Nyumba 162, Ali Hassan Mwinyi Road",Mjini,Ruvuma,52372,+255 74 891 513,maktaba81@smartlibrary.go.tz,8:00AM-4:00PM,1961-02-07,73118,Active
+82,Maktaba ya Mhasibu - Buhongwa,"Nyumba 388, Zimbabwe Street",Buhongwa,Mwanza,91973,+255 66 878 152,maktaba82@smartlibrary.go.tz,9:00AM-8:00PM,1984-12-16,73987,Active
+83,Maktaba ya Lukamba - Ruaha,"Nyumba 15, Mtema Street",Ruaha,Iringa,89806,+255 62 345 826,maktaba83@smartlibrary.go.tz,9:00AM-8:00PM,1988-11-17,74199,Active
+84,Maktaba ya Mkenda - Mjini,"Nyumba 431, Nkrumah Street",Mjini,Mara,70482,+255 74 763 952,maktaba84@smartlibrary.go.tz,9:00AM-8:00PM,2005-09-17,40254,Active
+85,Maktaba ya Kibona - Soweto,"Nyumba 242, Shangani Street",Soweto,Kilimanjaro,69871,+255 67 248 492,maktaba85@smartlibrary.go.tz,9:00AM-8:00PM,2014-10-10,68616,Active
+86,Maktaba ya Segerea - Itende,"House 438, Mansfield Street",Itende,Mbeya,54548,+255 62 619 373,maktaba86@smartlibrary.go.tz,8:00AM-6:00PM,1986-05-18,41132,Active
+87,Maktaba ya Mkulima - Mjini,"Nyumba 77, Makongoro Road",Mjini,Shinyanga,80592,+255 66 453 440,maktaba87@smartlibrary.go.tz,8:00AM-4:00PM,2009-10-03,51441,Active
+88,Maktaba ya Matiku - Mjini,"Nyumba 358, Jamhuri Street",Mjini,Kagera,84946,+255 65 339 976,maktaba88@smartlibrary.go.tz,7:30AM-9:00PM,1964-12-01,43704,Active
+89,Maktaba ya Mwakyusa - Mjini,"Nyumba 340, Hurumzi Street",Mjini,Katavi,29936,+255 66 137 229,maktaba89@smartlibrary.go.tz,8:00AM-4:00PM,2013-12-13,45515,Active
+90,Maktaba ya Mfanyabiashara - Mjini,"Nyumba 270, Vuga Street",Mjini,Kaskazini Pemba,12011,+255 61 247 519,maktaba90@smartlibrary.go.tz,9:00AM-8:00PM,1967-09-18,63537,Active
+91,Maktaba ya Mnjokava - Kiusa,"House 333, Julius Nyerere Drive",Kiusa,Kilimanjaro,53065,+255 63 790 979,maktaba91@smartlibrary.go.tz,8:00AM-4:00PM,1995-02-04,43505,Active
+92,Maktaba ya Makweta - Mjini,"Nyumba 278, Malindi Street",Mjini,Kusini Unguja,90931,+255 74 340 746,maktaba92@smartlibrary.go.tz,8:30AM-5:30PM,1981-05-30,13846,Active
+93,Maktaba ya Mallya - Kikuyu,"Nyumba 154, Kenya Road",Kikuyu,Dodoma,16028,+255 78 915 157,maktaba93@smartlibrary.go.tz,8:30AM-5:30PM,1993-02-28,51131,Active
+94,Maktaba ya Mmbando - Chwaka,"House 406, Oysterbay Drive",Chwaka,Zanzibar,32280,+255 75 180 724,maktaba94@smartlibrary.go.tz,7:30AM-9:00PM,2016-08-06,33566,Active
+95,Maktaba ya Komba - Mjini,"Nyumba 327, Kisutu Street",Mjini,Shinyanga,70236,+255 77 782 109,maktaba95@smartlibrary.go.tz,7:30AM-9:00PM,1986-10-22,73643,Active
+96,Maktaba ya Mhande - Mjini,"House 154, Chang'ombe Road",Mjini,Mtwara,65615,+255 61 356 567,maktaba96@smartlibrary.go.tz,8:30AM-5:30PM,1978-11-15,52422,Active
+97,Maktaba ya Kijiji - Uhuru,"House 295, Yusuf Lule Road",Uhuru,Dodoma,48696,+255 71 949 774,maktaba97@smartlibrary.go.tz,7:30AM-9:00PM,1985-08-17,3061,Active
+98,Maktaba ya Ng'ombe - Mjini,"House 26, New Mkunazini Street",Mjini,Geita,75107,+255 63 393 894,maktaba98@smartlibrary.go.tz,9:00AM-8:00PM,2015-06-19,48179,Active
+99,Maktaba ya Marandu - Tongoni,"House 393, Nachingwea Street",Tongoni,Tanga,92345,+255 74 742 761,maktaba99@smartlibrary.go.tz,8:00AM-6:00PM,1988-09-19,59779,Active
+100,Maktaba ya Kijiji - Mjini,"Nyumba 466, Mapinduzi Road",Mjini,Kigoma,52823,+255 61 525 279,maktaba100@smartlibrary.go.tz,9:00AM-8:00PM,1972-11-09,72701,Active
+101,Maktaba ya Mkapa - Mjini,"House 140, Zimbabwe Street",Mjini,Kigoma,43681,+255 63 593 925,maktaba101@smartlibrary.go.tz,8:30AM-5:30PM,1991-05-23,17095,Active
+102,Maktaba ya Mtoni - Sombetini,"House 441, Malindi Street",Sombetini,Arusha,83048,+255 78 192 909,maktaba102@smartlibrary.go.tz,7:30AM-9:00PM,1962-04-02,36663,Active
+103,Maktaba ya Mrema - Mjini,"House 345, Tazara Road",Mjini,Mtwara,86619,+255 65 942 753,maktaba103@smartlibrary.go.tz,8:30AM-5:30PM,1970-09-21,32647,Active
+104,Maktaba ya Mhina - Mjini,"Nyumba 313, Egypt Road",Mjini,Singida,94889,+255 74 750 943,maktaba104@smartlibrary.go.tz,7:30AM-9:00PM,2023-11-24,41608,Active
+105,Maktaba ya Mwanasheria - Makole,"House 156, Ali Hassan Mwinyi Road",Makole,Dodoma,25220,+255 74 340 650,maktaba105@smartlibrary.go.tz,9:00AM-8:00PM,1995-11-14,61459,Active
+106,Maktaba ya Kariakoo - Mjini,"House 277, Azania Street",Mjini,Mjini Magharibi,86983,+255 61 844 258,maktaba106@smartlibrary.go.tz,7:30AM-9:00PM,2019-10-04,14978,Active
+107,Maktaba ya Kessy - Mjini,"House 144, Oysterbay Drive",Mjini,Singida,58566,+255 76 554 555,maktaba107@smartlibrary.go.tz,9:00AM-8:00PM,1993-07-16,15022,Closed
+108,Maktaba ya Mikocheni - Mjini,"House 331, Libya Street",Mjini,Kigoma,17936,+255 65 382 294,maktaba108@smartlibrary.go.tz,8:00AM-6:00PM,2001-10-18,14015,Active
+109,Maktaba ya Mnya - Mjini,"House 11, Sokoine Drive",Mjini,Tabora,53713,+255 76 228 905,maktaba109@smartlibrary.go.tz,8:00AM-4:00PM,1979-05-31,10992,Active
+110,Maktaba ya Mtolea - Mjini,"House 417, Tandamti Street",Mjini,Ruvuma,53064,+255 62 251 907,maktaba110@smartlibrary.go.tz,8:00AM-4:00PM,1961-04-03,38342,Active
+111,Maktaba ya Mwilola - Nsoho,"Nyumba 90, Libya Street",Nsoho,Mbeya,96646,+255 63 126 234,maktaba111@smartlibrary.go.tz,8:00AM-6:00PM,1993-02-20,33186,Active
+112,Maktaba ya Kariakoo - Kigamboni,"Nyumba 380, Maktaba Street",Kigamboni,Dar es Salaam,78955,+255 74 863 165,maktaba112@smartlibrary.go.tz,7:30AM-9:00PM,2001-03-21,49453,Active
+113,Maktaba ya Shirima - Mpunguzi,"Nyumba 315, Mozambique Street",Mpunguzi,Dodoma,96363,+255 67 408 569,maktaba113@smartlibrary.go.tz,8:00AM-6:00PM,1966-06-17,64781,Active
+114,Maktaba ya Mjenzi - Mjini,"Nyumba 365, Nachingwea Street",Mjini,Mara,19632,+255 74 429 722,maktaba114@smartlibrary.go.tz,9:00AM-8:00PM,1966-11-23,18540,Active
+115,Maktaba ya Mbagala - Mjini,"House 167, Sudan Street",Mjini,Tabora,88301,+255 67 401 564,maktaba115@smartlibrary.go.tz,8:00AM-4:00PM,2015-04-26,58387,Active
+116,Maktaba ya Mwangalizi - Mjini,"House 334, Independence Avenue",Mjini,Katavi,38183,+255 65 562 333,maktaba116@smartlibrary.go.tz,7:30AM-9:00PM,1991-05-30,61441,Active
+117,Maktaba ya Komba - Mjini,"Nyumba 161, Uhuru Street",Mjini,Njombe,59060,+255 75 803 585,maktaba117@smartlibrary.go.tz,8:00AM-6:00PM,1969-03-09,13188,Active
+118,Maktaba ya Mshauri - Mkonze,"Nyumba 31, Hurumzi Street",Mkonze,Dodoma,83608,+255 67 437 786,maktaba118@smartlibrary.go.tz,8:00AM-6:00PM,1997-11-09,48346,Active
+119,Maktaba ya Muro - Mjini,"Nyumba 469, Malindi Street",Mjini,Mjini Magharibi,47700,+255 68 419 460,maktaba119@smartlibrary.go.tz,8:00AM-6:00PM,2012-11-06,68507,Active
+120,Maktaba ya Kinondoni - Mjini,"Nyumba 56, Nigeria Road",Mjini,Geita,82910,+255 78 217 880,maktaba120@smartlibrary.go.tz,8:30AM-5:30PM,2012-07-04,31643,Active

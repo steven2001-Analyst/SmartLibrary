@@ -1,0 +1,601 @@
+publisher_id,publisher_name,address,city,region,country,phone,email,website,founded_year,specialization
+1,Mkuki na Nyota Publishers,"House 448, Nachingwea Street",Njiro,Arusha,Tanzania,+255 63 933 800,info@mkukinanyotapub.co.tz,www.mkukinanyotapub.co.tz,1981,Kidini
+2,Twaweza Publications,"Nyumba 403, Ghana Road",Stone Town,Zanzibar,Tanzania,+255 63 480 338,info@twawezapublicat.co.tz,www.twawezapublicat.co.tz,1980,Huru
+3,E&D Vision Publishing,"House 395, Hurumzi Street",Mbeya Mjini,Mbeya,Tanzania,+255 68 817 724,info@e&dvisionpublis.co.tz,www.e&dvisionpublis.co.tz,1966,Biashara
+4,ReadIt Publishers,"House 1, Bagamoyo Road",Mjini,Simiyu,Tanzania,+255 63 371 643,info@readitpublisher.co.tz,www.readitpublisher.co.tz,2001,Kidini
+5,Jomo Publishing House,"Nyumba 297, Shangani Street",Oysterbay,Dar es Salaam,Tanzania,+255 77 155 183,info@jomopublishingh.co.tz,www.jomopublishingh.co.tz,2008,Kiufundi
+6,African Writers Press,"Nyumba 312, Bagamoyo Road",Mjini,Kusini Unguja,Tanzania,+255 75 825 951,info@africanwritersp.co.tz,www.africanwritersp.co.tz,1984,Hadithi
+7,Tanzania Publishing House,"House 455, Uhuru Street",Mjini,Shinyanga,Tanzania,+255 69 224 570,info@tanzaniapublish.co.tz,www.tanzaniapublish.co.tz,1962,Kiufundi
+8,Nkuki ni Nyota,"Nyumba 393, Julius Nyerere Drive",Mjini,Katavi,Tanzania,+255 77 627 973,info@nkukininyota.co.tz,www.nkukininyota.co.tz,1994,Biashara
+9,Mabala Press,"Nyumba 463, Tandamti Street",Paje,Zanzibar,Tanzania,+255 66 182 368,info@mabalapress.co.tz,www.mabalapress.co.tz,1991,Kidini
+10,Kioo Press,"Nyumba 291, Zimbabwe Street",Maweni,Tanga,Tanzania,+255 67 901 989,info@kioopress.co.tz,www.kioopress.co.tz,2010,Kidini
+11,Msingi Publishers,"House 213, Maktaba Street",Mjini,Mjini Magharibi,Tanzania,+255 68 432 212,info@msingipublisher.co.tz,www.msingipublisher.co.tz,2000,Kidini
+12,Hekima Publishers,"House 292, Algeria Street",Mjini,Mtwara,Tanzania,+255 67 842 803,info@hekimapublisher.co.tz,www.hekimapublisher.co.tz,1998,Elimu
+13,Chuo cha Ushairi,"House 76, Lumumba Street",Mjini,Rukwa,Tanzania,+255 78 952 534,info@chuochaushairi.co.tz,www.chuochaushairi.co.tz,1971,Biashara
+14,Mwalimu Press,"Nyumba 24, Haile Selassie Road",Chang'ombe,Dodoma,Tanzania,+255 69 613 354,info@mwalimupress.co.tz,www.mwalimupress.co.tz,1996,Hadithi
+15,Tanganyika Publishing,"Nyumba 48, Mtema Street",Mjini,Njombe,Tanzania,+255 76 433 507,info@tanganyikapubli.co.tz,www.tanganyikapubli.co.tz,1980,Kiufundi
+16,Bongo Publications,"Nyumba 74, New Mkunazini Street",Uhuru,Dodoma,Tanzania,+255 74 768 385,info@bongopublicatio.co.tz,www.bongopublicatio.co.tz,1966,Hadithi
+17,Azania Press,"House 351, Yusuf Lule Road",Mjini,Kigoma,Tanzania,+255 65 362 644,info@azaniapress.co.tz,www.azaniapress.co.tz,1974,Huru
+18,Simba Publications,"House 219, Ghana Road",Paje,Zanzibar,Tanzania,+255 62 654 745,info@simbapublicatio.co.tz,www.simbapublicatio.co.tz,2000,Kidini
+19,Mlimani Publishers,"House 133, Mozambique Street",Mjini,Mara,Tanzania,+255 62 572 336,info@mlimanipublishe.co.tz,www.mlimanipublishe.co.tz,1980,Kiufundi
+20,Kiboko Press,"Nyumba 2, Mirambo Street",Mjini,Lindi,Tanzania,+255 74 717 871,info@kibokopress.co.tz,www.kibokopress.co.tz,1981,Asilia
+21,Ndoto Publishers,"Nyumba 257, Market Street",Mjini,Kusini Unguja,Tanzania,+255 76 551 646,info@ndotopublishers.co.tz,www.ndotopublishers.co.tz,2010,Kiufundi
+22,Pemba Press,"Nyumba 232, Libya Street",Mjini,Geita,Tanzania,+255 65 423 205,info@pembapress.co.tz,www.pembapress.co.tz,1974,Kidini
+23,Unguja Publications,"Nyumba 129, Maktaba Street",Mjini,Kusini Pemba,Tanzania,+255 75 467 762,info@ungujapublicati.co.tz,www.ungujapublicati.co.tz,2022,Biashara
+24,Kilimanjaro Press,"House 204, Malindi Street",Kikuyu,Dodoma,Tanzania,+255 68 382 272,info@kilimanjaropres.co.tz,www.kilimanjaropres.co.tz,1997,Huru
+25,Serengeti Books,"House 145, Algeria Street",Mjini,Njombe,Tanzania,+255 76 172 604,info@serengetibooks.co.tz,www.serengetibooks.co.tz,1989,Watoto
+26,Ngorongoro Press,"House 170, Kajificheni Street",Mjini,Mara,Tanzania,+255 62 973 375,info@ngorongoropress.co.tz,www.ngorongoropress.co.tz,1995,Huru
+27,Zanzibar Publications,"Nyumba 259, India Street",Mjini,Kagera,Tanzania,+255 68 690 789,info@zanzibarpublica.co.tz,www.zanzibarpublica.co.tz,1987,Huru
+28,Dar Press,"Nyumba 189, New Mkunazini Street",Mjini,Geita,Tanzania,+255 63 944 721,info@darpress.co.tz,www.darpress.co.tz,1979,Elimu
+29,Morogoro Publishers,"House 243, Mkwepu Street",Mjini,Kusini Unguja,Tanzania,+255 74 612 648,info@morogoropublish.co.tz,www.morogoropublish.co.tz,2017,Kidini
+30,Dodoma Press,"House 203, Kawawa Road",Zuzu,Dodoma,Tanzania,+255 74 970 991,info@dodomapress.co.tz,www.dodomapress.co.tz,2018,Watoto
+31,Arusha Publications,"Nyumba 48, India Street",Mjini,Kaskazini Unguja,Tanzania,+255 67 227 314,info@arushapublicati.co.tz,www.arushapublicati.co.tz,1995,Hadithi
+32,Mwanza Press,"House 160, Mozambique Street",Mjini,Kaskazini Unguja,Tanzania,+255 78 909 123,info@mwanzapress.co.tz,www.mwanzapress.co.tz,2019,Kiufundi
+33,Mbeya Publishers,"Nyumba 43, Zimbabwe Street",Chang'ombe,Dodoma,Tanzania,+255 63 511 224,info@mbeyapublishers.co.tz,www.mbeyapublishers.co.tz,2002,Huru
+34,Tanga Press,"House 67, Sokoine Drive",Mjini,Ruvuma,Tanzania,+255 62 681 710,info@tangapress.co.tz,www.tangapress.co.tz,1986,Elimu
+35,Iringa Publishers,"Nyumba 236, Mwalimu Nyerere Road",Mjini,Rukwa,Tanzania,+255 71 752 741,info@iringapublisher.co.tz,www.iringapublisher.co.tz,1965,Hadithi
+36,Kagera Press,"House 339, Mapinduzi Road",Mjini,Ruvuma,Tanzania,+255 68 318 955,info@kagerapress.co.tz,www.kagerapress.co.tz,2011,Hadithi
+37,Shinyanga Publications,"House 50, Azania Street",Ilala,Dar es Salaam,Tanzania,+255 61 686 518,info@shinyangapublic.co.tz,www.shinyangapublic.co.tz,2003,Kidini
+38,Singida Press,"House 410, Mansfield Street",Mjini,Ruvuma,Tanzania,+255 74 511 950,info@singidapress.co.tz,www.singidapress.co.tz,1972,Kiufundi
+39,Kigoma Publishers,"Nyumba 108, Gizenga Street",Mjini,Kusini Pemba,Tanzania,+255 77 720 844,info@kigomapublisher.co.tz,www.kigomapublisher.co.tz,1976,Huru
+40,Lindi Press,"House 232, Morogoro Road",Mjini,Kaskazini Unguja,Tanzania,+255 63 755 750,info@lindipress.co.tz,www.lindipress.co.tz,1993,Kiufundi
+41,Mtwara Publications,"House 212, Yusuf Lule Road",Mjini,Songwe,Tanzania,+255 74 731 666,info@mtwarapublicati.co.tz,www.mtwarapublicati.co.tz,1988,Kidini
+42,Ruvuma Press,"Nyumba 190, Nachingwea Street",Mjini,Katavi,Tanzania,+255 74 903 761,info@ruvumapress.co.tz,www.ruvumapress.co.tz,2014,Kiufundi
+43,Tabora Publishers,"Nyumba 155, Shangani Street",Mjini,Kaskazini Unguja,Tanzania,+255 77 275 356,info@taborapublisher.co.tz,www.taborapublisher.co.tz,1994,Kidini
+44,Kahama Press,"Nyumba 58, Tazara Road",Chang'ombe,Dodoma,Tanzania,+255 66 490 475,info@kahamapress.co.tz,www.kahamapress.co.tz,2009,Biashara
+45,Geita Publications,"House 214, Uhuru Street",Mbabara,Dodoma,Tanzania,+255 69 977 773,info@geitapublicatio.co.tz,www.geitapublicatio.co.tz,2003,Biashara
+46,Katavi Press,"Nyumba 379, Lyakuti Street",Mjini,Mtwara,Tanzania,+255 62 653 545,info@katavipress.co.tz,www.katavipress.co.tz,1982,Kiufundi
+47,Njombe Publications,"House 412, Yusuf Lule Road",Mjini,Kusini Unguja,Tanzania,+255 65 178 446,info@njombepublicati.co.tz,www.njombepublicati.co.tz,1966,Huru
+48,Simiyu Press,"Nyumba 90, Chang'ombe Road",Mjini,Singida,Tanzania,+255 76 893 647,info@simiyupress.co.tz,www.simiyupress.co.tz,1976,Kidini
+49,Songwe Publishers,"Nyumba 50, Tandamti Street",Mbabara,Dodoma,Tanzania,+255 63 649 811,info@songwepublisher.co.tz,www.songwepublisher.co.tz,2013,Biashara
+50,Mara Press,"Nyumba 295, Julius Nyerere Drive",Mjini,Ruvuma,Tanzania,+255 67 803 453,info@marapress.co.tz,www.marapress.co.tz,1992,Asilia
+51,Mpangaji Press,"Nyumba 299, Algeria Street",Mjini,Katavi,Tanzania,+255 65 915 780,info@mpangajipress.co.tz,www.mpangajipress.co.tz,2017,Kiufundi
+52,Kimaro Press,"House 433, Nelson Mandela Road",Mjini,Njombe,Tanzania,+255 74 858 445,info@kimaropress.co.tz,www.kimaropress.co.tz,1994,Elimu
+53,Mlimuka Press,"House 128, Hurumzi Street",Mjini,Kusini Pemba,Tanzania,+255 65 911 650,info@mlimukapress.co.tz,www.mlimukapress.co.tz,1987,Biashara
+54,Muuguzi Press,"Nyumba 88, Nachingwea Street",Mjini,Mara,Tanzania,+255 71 319 726,info@muuguzipress.co.tz,www.muuguzipress.co.tz,2015,Watoto
+55,Nkya Press,"Nyumba 477, Mkunguni Street",Oysterbay,Dar es Salaam,Tanzania,+255 77 577 878,info@nkyapress.co.tz,www.nkyapress.co.tz,2013,Hadithi
+56,Msanidi Press,"House 194, Makongoro Road",Mjini,Simiyu,Tanzania,+255 75 642 692,info@msanidipress.co.tz,www.msanidipress.co.tz,1972,Hadithi
+57,Luvanda Publications,"Nyumba 281, Mapinduzi Road",Lugalo,Morogoro,Tanzania,+255 68 645 285,info@luvandapublicat.co.tz,www.luvandapublicat.co.tz,1968,Kidini
+58,Komba Press,"House 287, Tandamti Street",Mjini,Kagera,Tanzania,+255 71 977 340,info@kombapress.co.tz,www.kombapress.co.tz,1982,Hadithi
+59,Mswahili Press,"Nyumba 111, Kenya Road",Mjini,Lindi,Tanzania,+255 77 995 851,info@mswahilipress.co.tz,www.mswahilipress.co.tz,1969,Kiufundi
+60,Kiwango Press,"Nyumba 18, Mwalimu Nyerere Road",Mjini,Mara,Tanzania,+255 68 300 352,info@kiwangopress.co.tz,www.kiwangopress.co.tz,2016,Huru
+61,Mzizima Press,"Nyumba 128, Tazara Road",Mjini,Mara,Tanzania,+255 65 573 595,info@mzizimapress.co.tz,www.mzizimapress.co.tz,1984,Huru
+62,Tandale Press,"House 98, Market Street",Mjini,Njombe,Tanzania,+255 66 216 935,info@tandalepress.co.tz,www.tandalepress.co.tz,1989,Asilia
+63,Mpangaji Press,"House 16, Shangani Street",Mjini,Kusini Unguja,Tanzania,+255 75 445 596,info@mpangajipress.co.tz,www.mpangajipress.co.tz,2021,Elimu
+64,Shirima Publications,"House 353, Jamhuri Street",Mjini,Rukwa,Tanzania,+255 62 752 847,info@shirimapublicat.co.tz,www.shirimapublicat.co.tz,1963,Hadithi
+65,Luvanda Press,"House 365, Congo Street",Mjini,Mara,Tanzania,+255 77 909 930,info@luvandapress.co.tz,www.luvandapress.co.tz,2006,Elimu
+66,Ngatula Publications,"House 184, Tazara Road",Mjini,Singida,Tanzania,+255 74 316 292,info@ngatulapublicat.co.tz,www.ngatulapublicat.co.tz,1978,Kidini
+67,Shirima Press,"Nyumba 107, Ghana Road",Mjini,Katavi,Tanzania,+255 65 101 765,info@shirimapress.co.tz,www.shirimapress.co.tz,2019,Kidini
+68,Mvuvi Press,"House 73, Sudan Street",Mjini,Kaskazini Unguja,Tanzania,+255 68 133 439,info@mvuvipress.co.tz,www.mvuvipress.co.tz,1978,Hadithi
+69,MpigaPicha Publications,"Nyumba 79, Bagamoyo Road",Mjini,Mjini Magharibi,Tanzania,+255 78 521 542,info@mpigapichapubli.co.tz,www.mpigapichapubli.co.tz,1962,Kiufundi
+70,Mwijage Press,"House 269, Kisutu Street",Mjini,Songwe,Tanzania,+255 75 270 266,info@mwijagepress.co.tz,www.mwijagepress.co.tz,2003,Huru
+71,Ngatula Press,"Nyumba 324, Shangani Street",Tegeta,Dar es Salaam,Tanzania,+255 78 149 391,info@ngatulapress.co.tz,www.ngatulapress.co.tz,1995,Kiufundi
+72,Kurasini Press,"House 410, Market Street",Kihonda,Morogoro,Tanzania,+255 76 334 558,info@kurasinipress.co.tz,www.kurasinipress.co.tz,1963,Huru
+73,Mzizima Publications,"Nyumba 24, Jamhuri Street",Mjini,Simiyu,Tanzania,+255 74 226 567,info@mzizimapublicat.co.tz,www.mzizimapublicat.co.tz,1998,Asilia
+74,Saria Press,"House 135, Mtema Street",Mjini,Tabora,Tanzania,+255 76 786 289,info@sariapress.co.tz,www.sariapress.co.tz,2011,Hadithi
+75,Laiser Press,"House 348, Independence Avenue",Mjini,Mjini Magharibi,Tanzania,+255 78 370 743,info@laiserpress.co.tz,www.laiserpress.co.tz,1963,Kidini
+76,Mchunguzi Press,"Nyumba 495, Azania Street",Mjini,Mtwara,Tanzania,+255 77 517 297,info@mchunguzipress.co.tz,www.mchunguzipress.co.tz,1981,Hadithi
+77,Mmbando Press,"House 175, Makongoro Road",Maweni,Tanga,Tanzania,+255 69 907 801,info@mmbandopress.co.tz,www.mmbandopress.co.tz,1989,Hadithi
+78,Mtolea Press,"House 296, Julius Nyerere Drive",Mjini,Ruvuma,Tanzania,+255 61 422 226,info@mtoleapress.co.tz,www.mtoleapress.co.tz,1974,Kiufundi
+79,Zitto Publications,"Nyumba 253, Maktaba Street",Dodoma Mjini,Dodoma,Tanzania,+255 78 139 700,info@zittopublicatio.co.tz,www.zittopublicatio.co.tz,1995,Kidini
+80,Mpeli Press,"Nyumba 472, Tandamti Street",Chwaka,Zanzibar,Tanzania,+255 63 176 192,info@mpelipress.co.tz,www.mpelipress.co.tz,1986,Asilia
+81,Mchoro Publications,"House 261, Chang'ombe Road",Mjini,Rukwa,Tanzania,+255 69 343 308,info@mchoropublicati.co.tz,www.mchoropublicati.co.tz,1978,Kidini
+82,Mhina Press,"House 371, Kawawa Road",Mjini,Mara,Tanzania,+255 78 589 178,info@mhinapress.co.tz,www.mhinapress.co.tz,1988,Asilia
+83,Mkenda Press,"Nyumba 236, Samora Avenue",Mjini,Mtwara,Tanzania,+255 76 243 870,info@mkendapress.co.tz,www.mkendapress.co.tz,2012,Kiufundi
+84,Kawe Publications,"House 134, Sokoine Drive",Njoro,Kilimanjaro,Tanzania,+255 67 178 706,info@kawepublication.co.tz,www.kawepublication.co.tz,1994,Biashara
+85,Mwakyanjala Press,"House 206, Zimbabwe Street",Boma,Morogoro,Tanzania,+255 77 813 819,info@mwakyanjalapres.co.tz,www.mwakyanjalapres.co.tz,2004,Hadithi
+86,Komba Press,"House 293, Nigeria Road",Mjini,Tabora,Tanzania,+255 78 652 105,info@kombapress.co.tz,www.kombapress.co.tz,1996,Watoto
+87,Kipenzi Publications,"House 19, Ghana Road",Mjini,Kaskazini Pemba,Tanzania,+255 62 553 520,info@kipenzipublicat.co.tz,www.kipenzipublicat.co.tz,2005,Kidini
+88,Mzizima Press,"House 348, Mandela Road",Mjini,Songwe,Tanzania,+255 76 959 927,info@mzizimapress.co.tz,www.mzizimapress.co.tz,1997,Watoto
+89,Nkya Press,"House 70, Kawawa Road",Mji Mkongwe,Zanzibar,Tanzania,+255 74 844 553,info@nkyapress.co.tz,www.nkyapress.co.tz,1985,Biashara
+90,Mfuga Publications,"House 366, Uhuru Street",Mjini,Simiyu,Tanzania,+255 66 970 651,info@mfugapublicatio.co.tz,www.mfugapublicatio.co.tz,2007,Watoto
+91,Mhariri Publications,"House 140, Mansfield Street",Iringa Mjini,Iringa,Tanzania,+255 71 657 118,info@mhariripublicat.co.tz,www.mhariripublicat.co.tz,2008,Biashara
+92,Ilala Press,"Nyumba 55, Haile Selassie Road",Rau,Kilimanjaro,Tanzania,+255 67 778 373,info@ilalapress.co.tz,www.ilalapress.co.tz,2016,Asilia
+93,Mtoni Publications,"Nyumba 51, Egypt Road",Mjini,Kaskazini Pemba,Tanzania,+255 62 673 471,info@mtonipublicatio.co.tz,www.mtonipublicatio.co.tz,1973,Biashara
+94,Vingunguti Publications,"House 274, Haile Selassie Road",Mjini,Kigoma,Tanzania,+255 71 797 864,info@vingungutipubli.co.tz,www.vingungutipubli.co.tz,2023,Kidini
+95,Mlalazi Press,"House 299, Libya Street",Mjini,Kaskazini Pemba,Tanzania,+255 66 264 983,info@mlalazipress.co.tz,www.mlalazipress.co.tz,2016,Biashara
+96,Mwamakula Publications,"Nyumba 466, Oysterbay Drive",Upanga,Dar es Salaam,Tanzania,+255 75 933 460,info@mwamakulapublic.co.tz,www.mwamakulapublic.co.tz,1987,Asilia
+97,Mnjokava Press,"Nyumba 131, Mtema Street",Mjini,Rukwa,Tanzania,+255 66 349 895,info@mnjokavapress.co.tz,www.mnjokavapress.co.tz,2015,Kiufundi
+98,Mallya Publications,"Nyumba 167, Nachingwea Street",Mjini,Kaskazini Pemba,Tanzania,+255 75 446 788,info@mallyapublicati.co.tz,www.mallyapublicati.co.tz,2000,Hadithi
+99,Kariakoo Publications,"Nyumba 381, Kijitonyama Street",Mjini,Kigoma,Tanzania,+255 63 290 921,info@kariakoopublica.co.tz,www.kariakoopublica.co.tz,2006,Kidini
+100,Lukamba Press,"House 126, Malindi Street",Mjini,Kusini Unguja,Tanzania,+255 61 752 529,info@lukambapress.co.tz,www.lukambapress.co.tz,2020,Elimu
+101,Mchoraji Publications,"Nyumba 124, Libya Street",Mjini,Lindi,Tanzania,+255 76 385 863,info@mchorajipublica.co.tz,www.mchorajipublica.co.tz,1989,Huru
+102,Mtaalamu Press,"House 89, Mkwepu Street",Sakina,Arusha,Tanzania,+255 75 934 815,info@mtaalamupress.co.tz,www.mtaalamupress.co.tz,1982,Elimu
+103,Mcha Publications,"House 475, Libya Street",Mjini,Kagera,Tanzania,+255 76 508 407,info@mchapublication.co.tz,www.mchapublication.co.tz,2008,Kiufundi
+104,Mikocheni Press,"House 225, Shangani Street",Mjini,Mtwara,Tanzania,+255 71 564 865,info@mikochenipress.co.tz,www.mikochenipress.co.tz,2022,Hadithi
+105,Kijitonyama Publications,"Nyumba 229, Makongoro Road",Shangani,Zanzibar,Tanzania,+255 74 839 660,info@kijitonyamapubl.co.tz,www.kijitonyamapubl.co.tz,1966,Kidini
+106,Mvita Press,"Nyumba 240, Kawawa Road",Mjini,Shinyanga,Tanzania,+255 66 990 835,info@mvitapress.co.tz,www.mvitapress.co.tz,1961,Watoto
+107,Lekule Publications,"House 266, Nelson Mandela Road",Mjini,Kigoma,Tanzania,+255 62 192 361,info@lekulepublicati.co.tz,www.lekulepublicati.co.tz,1981,Watoto
+108,Mrema Press,"Nyumba 430, Kenya Road",Boma,Morogoro,Tanzania,+255 78 578 977,info@mremapress.co.tz,www.mremapress.co.tz,1982,Watoto
+109,Mwansasu Publications,"Nyumba 258, Maktaba Street",Kikuyu,Dodoma,Tanzania,+255 67 492 101,info@mwansasupublica.co.tz,www.mwansasupublica.co.tz,1987,Biashara
+110,Shirima Press,"Nyumba 96, Tandamti Street",Mkuyuni,Mwanza,Tanzania,+255 69 164 836,info@shirimapress.co.tz,www.shirimapress.co.tz,1978,Biashara
+111,Lukamba Publications,"Nyumba 74, Kenya Road",Mjini,Mara,Tanzania,+255 65 708 604,info@lukambapublicat.co.tz,www.lukambapublicat.co.tz,2003,Watoto
+112,Magomeni Press,"Nyumba 244, Mwalimu Nyerere Road",Mjini,Singida,Tanzania,+255 76 375 924,info@magomenipress.co.tz,www.magomenipress.co.tz,1981,Huru
+113,Tandale Publications,"Nyumba 236, Sokoine Drive",Mjini,Kaskazini Pemba,Tanzania,+255 78 960 766,info@tandalepublicat.co.tz,www.tandalepublicat.co.tz,1967,Watoto
+114,Lekule Press,"House 434, Sudan Street",Mjini,Tabora,Tanzania,+255 76 664 534,info@lekulepress.co.tz,www.lekulepress.co.tz,1962,Hadithi
+115,Mhina Publications,"House 18, Mandela Road",Mjini,Kusini Unguja,Tanzania,+255 61 475 381,info@mhinapublicatio.co.tz,www.mhinapublicatio.co.tz,1962,Kiufundi
+116,Kessy Publications,"House 29, Nigeria Road",Kiusa,Kilimanjaro,Tanzania,+255 68 868 802,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,1973,Kidini
+117,Mkumbukwa Publications,"Nyumba 302, Mozambique Street",Kihonda,Morogoro,Tanzania,+255 68 557 872,info@mkumbukwapublic.co.tz,www.mkumbukwapublic.co.tz,1978,Asilia
+118,Mwageni Press,"Nyumba 246, Lumumba Street",Mjini,Mjini Magharibi,Tanzania,+255 74 457 856,info@mwagenipress.co.tz,www.mwagenipress.co.tz,2018,Biashara
+119,Mfuko Press,"Nyumba 385, Pugu Road",Mbezi,Dar es Salaam,Tanzania,+255 66 558 118,info@mfukopress.co.tz,www.mfukopress.co.tz,1973,Asilia
+120,Mlenga Publications,"House 57, Lumumba Street",Mjini,Simiyu,Tanzania,+255 71 326 392,info@mlengapublicati.co.tz,www.mlengapublicati.co.tz,1990,Asilia
+121,Mjenzi Press,"Nyumba 432, Ali Hassan Mwinyi Road",Mjini,Kagera,Tanzania,+255 61 497 489,info@mjenzipress.co.tz,www.mjenzipress.co.tz,2011,Kidini
+122,Sokoine Publications,"Nyumba 327, Congo Street",Mjini,Shinyanga,Tanzania,+255 74 429 213,info@sokoinepublicat.co.tz,www.sokoinepublicat.co.tz,1976,Hadithi
+123,Mwalongo Press,"Nyumba 161, Market Street",Mji Mpya,Kilimanjaro,Tanzania,+255 63 608 701,info@mwalongopress.co.tz,www.mwalongopress.co.tz,1979,Huru
+124,Kuoko Publications,"Nyumba 97, Azania Street",Kijitonyama,Dar es Salaam,Tanzania,+255 67 217 441,info@kuokopublicatio.co.tz,www.kuokopublicatio.co.tz,1995,Asilia
+125,Mwijage Publications,"Nyumba 166, New Mkunazini Street",Mjini,Tabora,Tanzania,+255 63 989 753,info@mwijagepublicat.co.tz,www.mwijagepublicat.co.tz,1968,Kidini
+126,Mwakyembe Publications,"Nyumba 425, New Mkunazini Street",Mjini,Katavi,Tanzania,+255 61 237 298,info@mwakyembepublic.co.tz,www.mwakyembepublic.co.tz,2013,Hadithi
+127,Mzizima Press,"Nyumba 80, Maktaba Street",Soweto,Kilimanjaro,Tanzania,+255 68 307 722,info@mzizimapress.co.tz,www.mzizimapress.co.tz,2014,Kiufundi
+128,Chang'ombe Press,"Nyumba 98, Samora Avenue",Mjini,Pwani,Tanzania,+255 77 700 997,info@chang'ombepress.co.tz,www.chang'ombepress.co.tz,2002,Hadithi
+129,Mwamakula Publications,"Nyumba 74, Maktaba Street",Mjini,Kaskazini Pemba,Tanzania,+255 76 484 235,info@mwamakulapublic.co.tz,www.mwamakulapublic.co.tz,1976,Asilia
+130,Chombo Press,"House 40, Julius Nyerere Drive",Mjini,Kaskazini Unguja,Tanzania,+255 75 132 995,info@chombopress.co.tz,www.chombopress.co.tz,1995,Asilia
+131,Mswahili Publications,"Nyumba 201, Shangani Street",Ilemela,Mwanza,Tanzania,+255 66 453 214,info@mswahilipublica.co.tz,www.mswahilipublica.co.tz,1998,Elimu
+132,Mhasibu Press,"Nyumba 89, Mkunguni Street",Mjini,Kusini Unguja,Tanzania,+255 69 473 328,info@mhasibupress.co.tz,www.mhasibupress.co.tz,2005,Huru
+133,Mjenzi Publications,"Nyumba 266, Jamhuri Street",Mjini,Lindi,Tanzania,+255 66 686 361,info@mjenzipublicati.co.tz,www.mjenzipublicati.co.tz,2006,Asilia
+134,Magomeni Press,"House 155, Ali Hassan Mwinyi Road",Mjini,Kaskazini Unguja,Tanzania,+255 71 926 849,info@magomenipress.co.tz,www.magomenipress.co.tz,1992,Biashara
+135,Ununio Press,"Nyumba 250, Kenya Road",Njoro,Kilimanjaro,Tanzania,+255 62 800 853,info@ununiopress.co.tz,www.ununiopress.co.tz,2011,Elimu
+136,Mchoraji Press,"House 365, India Street",Mjini,Kusini Unguja,Tanzania,+255 62 606 540,info@mchorajipress.co.tz,www.mchorajipress.co.tz,1994,Hadithi
+137,Mchoro Publications,"House 71, Kenya Road",Mjini,Kaskazini Pemba,Tanzania,+255 77 429 776,info@mchoropublicati.co.tz,www.mchoropublicati.co.tz,2021,Kiufundi
+138,Nditi Publications,"Nyumba 345, Mkwepu Street",Mjini,Kaskazini Pemba,Tanzania,+255 75 516 305,info@nditipublicatio.co.tz,www.nditipublicatio.co.tz,1970,Huru
+139,Mhubiri Publications,"Nyumba 221, Kijitonyama Street",Mjini,Katavi,Tanzania,+255 68 786 926,info@mhubiripublicat.co.tz,www.mhubiripublicat.co.tz,1996,Hadithi
+140,Ngowi Press,"Nyumba 360, Haile Selassie Road",Mjini,Simiyu,Tanzania,+255 76 598 503,info@ngowipress.co.tz,www.ngowipress.co.tz,1981,Biashara
+141,Mtei Publications,"House 413, Kisutu Street",Mjini,Njombe,Tanzania,+255 76 632 556,info@mteipublication.co.tz,www.mteipublication.co.tz,2006,Kiufundi
+142,Mnya Publications,"Nyumba 71, Mozambique Street",Mjini,Ruvuma,Tanzania,+255 67 784 756,info@mnyapublication.co.tz,www.mnyapublication.co.tz,1976,Hadithi
+143,Mhando Press,"Nyumba 217, Samora Avenue",Mjini,Pwani,Tanzania,+255 65 389 835,info@mhandopress.co.tz,www.mhandopress.co.tz,2022,Watoto
+144,Ng'ombe Press,"House 235, Uhuru Street",Mjini,Geita,Tanzania,+255 78 293 978,info@ng'ombepress.co.tz,www.ng'ombepress.co.tz,1982,Hadithi
+145,Kessy Publications,"House 476, Uhuru Street",Mji Mpya,Kilimanjaro,Tanzania,+255 74 127 269,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,1966,Watoto
+146,Mndolwa Publications,"Nyumba 95, Yusuf Lule Road",Mkuyuni,Mwanza,Tanzania,+255 75 445 811,info@mndolwapublicat.co.tz,www.mndolwapublicat.co.tz,1974,Kiufundi
+147,Macha Press,"House 222, Libya Street",Kimandolu,Arusha,Tanzania,+255 77 774 978,info@machapress.co.tz,www.machapress.co.tz,1985,Watoto
+148,Mfuko Publications,"Nyumba 304, Maktaba Street",Mjini,Singida,Tanzania,+255 68 730 224,info@mfukopublicatio.co.tz,www.mfukopublicatio.co.tz,2022,Kiufundi
+149,Mrema Press,"House 181, Egypt Road",Mjini,Songwe,Tanzania,+255 68 893 769,info@mremapress.co.tz,www.mremapress.co.tz,1993,Asilia
+150,Ilala Publications,"House 165, Mirambo Street",Mjini,Pwani,Tanzania,+255 67 857 168,info@ilalapublicatio.co.tz,www.ilalapublicatio.co.tz,2022,Biashara
+151,Mwalimu Press,"Nyumba 162, Kenya Road",Mjini,Mjini Magharibi,Tanzania,+255 71 979 246,info@mwalimupress.co.tz,www.mwalimupress.co.tz,1990,Kidini
+152,Mkuu Press,"Nyumba 67, Vuga Street",Mjini,Kaskazini Unguja,Tanzania,+255 68 484 230,info@mkuupress.co.tz,www.mkuupress.co.tz,1976,Asilia
+153,Kijiji Publications,"House 391, Congo Street",Mjini,Kusini Unguja,Tanzania,+255 78 769 474,info@kijijipublicati.co.tz,www.kijijipublicati.co.tz,2009,Elimu
+154,Mwandosya Press,"House 299, Mansfield Street",Mjini,Geita,Tanzania,+255 75 577 984,info@mwandosyapress.co.tz,www.mwandosyapress.co.tz,2023,Watoto
+155,Mndolwa Press,"Nyumba 300, Libya Street",Mjini,Kusini Pemba,Tanzania,+255 74 746 326,info@mndolwapress.co.tz,www.mndolwapress.co.tz,1974,Elimu
+156,Munuo Publications,"House 201, Azania Street",Zuzu,Dodoma,Tanzania,+255 77 463 425,info@munuopublicatio.co.tz,www.munuopublicatio.co.tz,1974,Hadithi
+157,Saria Publications,"Nyumba 312, Independence Avenue",Mjini,Kagera,Tanzania,+255 65 575 854,info@sariapublicatio.co.tz,www.sariapublicatio.co.tz,1996,Kiufundi
+158,Muro Publications,"House 349, New Mkunazini Street",Mwakibete,Mbeya,Tanzania,+255 67 368 148,info@muropublication.co.tz,www.muropublication.co.tz,1966,Kidini
+159,Kipenzi Publications,"Nyumba 343, Hurumzi Street",Mjini,Kigoma,Tanzania,+255 67 723 282,info@kipenzipublicat.co.tz,www.kipenzipublicat.co.tz,1965,Elimu
+160,Mtoni Press,"Nyumba 289, Kenya Road",Mjini,Simiyu,Tanzania,+255 65 224 567,info@mtonipress.co.tz,www.mtonipress.co.tz,1994,Biashara
+161,Kiwango Publications,"House 236, Shangani Street",Ruaha,Iringa,Tanzania,+255 68 574 988,info@kiwangopublicat.co.tz,www.kiwangopublicat.co.tz,1974,Elimu
+162,Mwamakula Press,"House 242, Mkunguni Street",Mjini,Tabora,Tanzania,+255 77 937 473,info@mwamakulapress.co.tz,www.mwamakulapress.co.tz,1996,Elimu
+163,Kabwe Press,"Nyumba 434, Samora Avenue",Mjini,Rukwa,Tanzania,+255 76 101 846,info@kabwepress.co.tz,www.kabwepress.co.tz,1991,Kidini
+164,Mchunguzi Publications,"House 273, Hurumzi Street",Kigamboni,Dar es Salaam,Tanzania,+255 76 689 650,info@mchunguzipublic.co.tz,www.mchunguzipublic.co.tz,1988,Biashara
+165,Mtoaji Publications,"House 82, Ghana Road",Mjini,Singida,Tanzania,+255 62 318 700,info@mtoajipublicati.co.tz,www.mtoajipublicati.co.tz,1982,Watoto
+166,Mtei Publications,"Nyumba 269, Pugu Road",Mjini,Tabora,Tanzania,+255 75 889 946,info@mteipublication.co.tz,www.mteipublication.co.tz,2000,Kiufundi
+167,MjenziMkuu Press,"House 64, Kijitonyama Street",Mjini,Kusini Pemba,Tanzania,+255 68 974 962,info@mjenzimkuupress.co.tz,www.mjenzimkuupress.co.tz,1992,Hadithi
+168,Mgaza Press,"Nyumba 242, Algeria Street",Uyole,Mbeya,Tanzania,+255 65 136 108,info@mgazapress.co.tz,www.mgazapress.co.tz,1994,Huru
+169,Mfanyikazi Press,"House 18, Zimbabwe Street",Mjini,Songwe,Tanzania,+255 65 634 756,info@mfanyikazipress.co.tz,www.mfanyikazipress.co.tz,1964,Watoto
+170,Mnunuzi Publications,"Nyumba 393, Libya Street",Shangani,Zanzibar,Tanzania,+255 69 304 740,info@mnunuzipublicat.co.tz,www.mnunuzipublicat.co.tz,1992,Kidini
+171,Mfundisi Publications,"House 306, Kijitonyama Street",Mjini,Kusini Unguja,Tanzania,+255 66 793 886,info@mfundisipublica.co.tz,www.mfundisipublica.co.tz,2012,Huru
+172,Mbezi Publications,"House 310, Algeria Street",Mjini,Katavi,Tanzania,+255 77 355 581,info@mbezipublicatio.co.tz,www.mbezipublicatio.co.tz,1985,Watoto
+173,Msuya Publications,"Nyumba 442, Hurumzi Street",Mjini,Njombe,Tanzania,+255 61 139 618,info@msuyapublicatio.co.tz,www.msuyapublicatio.co.tz,1966,Elimu
+174,Tegeta Publications,"House 421, Haile Selassie Road",Mjini,Kusini Unguja,Tanzania,+255 67 229 778,info@tegetapublicati.co.tz,www.tegetapublicati.co.tz,2006,Watoto
+175,MwalimuKiongozi Publications,"Nyumba 222, Kisutu Street",Tegeta,Dar es Salaam,Tanzania,+255 68 908 409,info@mwalimukiongozi.co.tz,www.mwalimukiongozi.co.tz,1989,Huru
+176,Kijiji Press,"House 70, Oysterbay Drive",Mbabara,Dodoma,Tanzania,+255 71 924 154,info@kijijipress.co.tz,www.kijijipress.co.tz,1991,Biashara
+177,Mwansasu Publications,"Nyumba 402, Haile Selassie Road",Mjini,Ruvuma,Tanzania,+255 62 627 866,info@mwansasupublica.co.tz,www.mwansasupublica.co.tz,1999,Huru
+178,Mhando Publications,"House 63, Lugalo Street",Mjini,Mjini Magharibi,Tanzania,+255 69 372 851,info@mhandopublicati.co.tz,www.mhandopublicati.co.tz,1994,Elimu
+179,Mshonaji Press,"House 393, Bagamoyo Road",Gangilonga,Iringa,Tanzania,+255 61 858 885,info@mshonajipress.co.tz,www.mshonajipress.co.tz,1965,Elimu
+180,Mfuko Press,"Nyumba 489, Oysterbay Drive",Msaranga,Kilimanjaro,Tanzania,+255 68 874 254,info@mfukopress.co.tz,www.mfukopress.co.tz,1995,Watoto
+181,Mrema Publications,"House 261, Rubya Road",Luchelele,Mwanza,Tanzania,+255 74 466 705,info@mremapublicatio.co.tz,www.mremapublicatio.co.tz,1966,Hadithi
+182,Mikocheni Press,"House 368, Nachingwea Street",Mji Mkongwe,Zanzibar,Tanzania,+255 61 232 476,info@mikochenipress.co.tz,www.mikochenipress.co.tz,1961,Elimu
+183,Muro Press,"Nyumba 370, Gizenga Street",Mjini,Songwe,Tanzania,+255 74 791 385,info@muropress.co.tz,www.muropress.co.tz,1999,Kidini
+184,Rwebangira Publications,"House 247, Sokoine Drive",Tabata,Dar es Salaam,Tanzania,+255 61 976 839,info@rwebangirapubli.co.tz,www.rwebangirapubli.co.tz,1975,Huru
+185,Mrema Publications,"Nyumba 403, Independence Avenue",Mkumbara,Tanga,Tanzania,+255 63 141 484,info@mremapublicatio.co.tz,www.mremapublicatio.co.tz,1981,Biashara
+186,Lowassa Press,"Nyumba 43, Gizenga Street",Mjini,Geita,Tanzania,+255 65 263 322,info@lowassapress.co.tz,www.lowassapress.co.tz,1981,Elimu
+187,MchezaNgoma Publications,"House 69, Haile Selassie Road",Mjini,Tabora,Tanzania,+255 68 396 577,info@mchezangomapubl.co.tz,www.mchezangomapubl.co.tz,1982,Kidini
+188,Chiduo Press,"Nyumba 177, Oysterbay Drive",Mjini,Kaskazini Unguja,Tanzania,+255 76 155 794,info@chiduopress.co.tz,www.chiduopress.co.tz,1970,Kiufundi
+189,Mwilola Press,"Nyumba 29, Mirambo Street",Mjini,Rukwa,Tanzania,+255 74 104 902,info@mwilolapress.co.tz,www.mwilolapress.co.tz,1967,Elimu
+190,Vingunguti Publications,"Nyumba 90, India Street",Mjini,Simiyu,Tanzania,+255 62 342 456,info@vingungutipubli.co.tz,www.vingungutipubli.co.tz,2005,Watoto
+191,Lukamba Publications,"House 263, Zimbabwe Street",Mawenzi,Kilimanjaro,Tanzania,+255 62 705 122,info@lukambapublicat.co.tz,www.lukambapublicat.co.tz,1990,Hadithi
+192,Mvuvi Press,"Nyumba 344, New Mkunazini Street",Mjini,Mjini Magharibi,Tanzania,+255 69 196 218,info@mvuvipress.co.tz,www.mvuvipress.co.tz,1990,Kidini
+193,Malima Publications,"Nyumba 448, Ghana Road",Mjini,Simiyu,Tanzania,+255 66 479 162,info@malimapublicati.co.tz,www.malimapublicati.co.tz,1994,Huru
+194,Mzizima Publications,"Nyumba 317, New Mkunazini Street",Mjini,Tabora,Tanzania,+255 62 297 542,info@mzizimapublicat.co.tz,www.mzizimapublicat.co.tz,1991,Huru
+195,MchezaNgoma Publications,"Nyumba 290, Pugu Road",Mjini,Tabora,Tanzania,+255 75 386 176,info@mchezangomapubl.co.tz,www.mchezangomapubl.co.tz,2010,Kidini
+196,Komba Press,"Nyumba 272, Sokoine Drive",Mjini,Pwani,Tanzania,+255 75 354 722,info@kombapress.co.tz,www.kombapress.co.tz,2013,Biashara
+197,Sheshe Publications,"House 232, Ali Hassan Mwinyi Road",Mjini,Lindi,Tanzania,+255 75 329 917,info@sheshepublicati.co.tz,www.sheshepublicati.co.tz,1987,Asilia
+198,Mtoni Press,"House 373, Lumumba Street",Mjini,Pwani,Tanzania,+255 71 750 955,info@mtonipress.co.tz,www.mtonipress.co.tz,2015,Hadithi
+199,Marandu Press,"House 171, Chang'ombe Road",Mjini,Simiyu,Tanzania,+255 62 811 823,info@marandupress.co.tz,www.marandupress.co.tz,1968,Kidini
+200,Mnunuzi Publications,"Nyumba 158, Malindi Street",Mjini,Kigoma,Tanzania,+255 75 878 292,info@mnunuzipublicat.co.tz,www.mnunuzipublicat.co.tz,1964,Elimu
+201,Mhande Press,"House 336, Nachingwea Street",Mjini,Geita,Tanzania,+255 76 217 936,info@mhandepress.co.tz,www.mhandepress.co.tz,2001,Kiufundi
+202,Msanidi Press,"Nyumba 193, Jamhuri Street",Mzinga,Morogoro,Tanzania,+255 66 867 408,info@msanidipress.co.tz,www.msanidipress.co.tz,2002,Watoto
+203,Mhando Publications,"House 1, Mandela Road",Ngamiani,Tanga,Tanzania,+255 65 491 369,info@mhandopublicati.co.tz,www.mhandopublicati.co.tz,1969,Elimu
+204,Mcha Publications,"House 8, Tazara Road",Mjini,Mjini Magharibi,Tanzania,+255 75 945 934,info@mchapublication.co.tz,www.mchapublication.co.tz,1988,Elimu
+205,Ilala Publications,"Nyumba 349, Bagamoyo Road",Mjini,Pwani,Tanzania,+255 65 946 737,info@ilalapublicatio.co.tz,www.ilalapublicatio.co.tz,1996,Hadithi
+206,Mhina Press,"House 150, Oysterbay Drive",Mjini,Simiyu,Tanzania,+255 63 794 191,info@mhinapress.co.tz,www.mhinapress.co.tz,2019,Asilia
+207,Mpangaji Publications,"House 183, Algeria Street",Mjini,Ruvuma,Tanzania,+255 75 287 986,info@mpangajipublica.co.tz,www.mpangajipublica.co.tz,1993,Watoto
+208,Sokoine Press,"Nyumba 303, Jamhuri Street",Chongoleani,Tanga,Tanzania,+255 76 351 497,info@sokoinepress.co.tz,www.sokoinepress.co.tz,2006,Huru
+209,Mfuga Press,"House 354, Shangani Street",Mjini,Songwe,Tanzania,+255 63 385 146,info@mfugapress.co.tz,www.mfugapress.co.tz,1962,Watoto
+210,Mabibo Publications,"House 28, Nachingwea Street",Mjini,Shinyanga,Tanzania,+255 62 390 215,info@mabibopublicati.co.tz,www.mabibopublicati.co.tz,2008,Kiufundi
+211,Mwanasheria Publications,"House 301, Mozambique Street",Mjini,Rukwa,Tanzania,+255 68 372 344,info@mwanasheriapubl.co.tz,www.mwanasheriapubl.co.tz,2003,Watoto
+212,Kabudi Publications,"House 490, Tandamti Street",Rau,Kilimanjaro,Tanzania,+255 68 266 852,info@kabudipublicati.co.tz,www.kabudipublicati.co.tz,1977,Hadithi
+213,Mgaza Press,"House 425, Bagamoyo Road",Nguvumali,Tanga,Tanzania,+255 67 954 488,info@mgazapress.co.tz,www.mgazapress.co.tz,1995,Hadithi
+214,Mndolwa Press,"Nyumba 165, Mtema Street",Msaranga,Kilimanjaro,Tanzania,+255 74 969 782,info@mndolwapress.co.tz,www.mndolwapress.co.tz,2005,Biashara
+215,Mganga Publications,"Nyumba 293, Tazara Road",Mjini,Ruvuma,Tanzania,+255 71 569 804,info@mgangapublicati.co.tz,www.mgangapublicati.co.tz,2018,Kiufundi
+216,Mwangalizi Press,"House 71, Kajificheni Street",Mjini,Kaskazini Unguja,Tanzania,+255 61 817 743,info@mwangalizipress.co.tz,www.mwangalizipress.co.tz,1972,Biashara
+217,Buguruni Publications,"House 51, Algeria Street",Njoro,Kilimanjaro,Tanzania,+255 68 653 984,info@bugurunipublica.co.tz,www.bugurunipublica.co.tz,1976,Kidini
+218,Kimaro Publications,"House 164, Ghana Road",Mjini,Geita,Tanzania,+255 67 185 243,info@kimaropublicati.co.tz,www.kimaropublicati.co.tz,1979,Biashara
+219,Lekule Press,"House 256, Sokoine Drive",Mjini,Ruvuma,Tanzania,+255 71 920 750,info@lekulepress.co.tz,www.lekulepress.co.tz,2012,Kiufundi
+220,Kuoko Press,"Nyumba 294, Sudan Street",Mjini,Tabora,Tanzania,+255 76 969 446,info@kuokopress.co.tz,www.kuokopress.co.tz,1979,Huru
+221,Marealle Publications,"House 237, Uhuru Street",Mjini,Kagera,Tanzania,+255 63 803 270,info@mareallepublica.co.tz,www.mareallepublica.co.tz,1986,Kiufundi
+222,Lukamba Publications,"House 137, Samora Avenue",Mkonze,Dodoma,Tanzania,+255 78 509 851,info@lukambapublicat.co.tz,www.lukambapublicat.co.tz,1977,Kiufundi
+223,Kessy Publications,"House 105, Mirambo Street",Maweni,Tanga,Tanzania,+255 71 789 358,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,2017,Huru
+224,Mlimuka Publications,"Nyumba 16, Haile Selassie Road",Mjini,Geita,Tanzania,+255 61 519 809,info@mlimukapublicat.co.tz,www.mlimukapublicat.co.tz,1989,Watoto
+225,Chang'ombe Publications,"House 436, Jamhuri Street",Mjini,Pwani,Tanzania,+255 74 283 656,info@chang'ombepubli.co.tz,www.chang'ombepubli.co.tz,1970,Kiufundi
+226,Mfundisi Press,"House 29, Gizenga Street",Mjini,Mjini Magharibi,Tanzania,+255 69 404 432,info@mfundisipress.co.tz,www.mfundisipress.co.tz,2022,Elimu
+227,Mshindi Press,"Nyumba 375, Pugu Road",Ubungo,Dar es Salaam,Tanzania,+255 75 645 545,info@mshindipress.co.tz,www.mshindipress.co.tz,2006,Watoto
+228,Mwanasheria Press,"Nyumba 107, Haile Selassie Road",Chang'ombe,Dodoma,Tanzania,+255 71 282 949,info@mwanasheriapres.co.tz,www.mwanasheriapres.co.tz,1990,Kiufundi
+229,Mbowe Publications,"House 414, Mwalimu Nyerere Road",Mjini,Pwani,Tanzania,+255 78 195 502,info@mbowepublicatio.co.tz,www.mbowepublicatio.co.tz,1987,Kiufundi
+230,Muuzaji Press,"House 459, Samora Avenue",Amani,Zanzibar,Tanzania,+255 63 291 676,info@muuzajipress.co.tz,www.muuzajipress.co.tz,2008,Watoto
+231,Mfundisi Publications,"House 179, Ali Hassan Mwinyi Road",Mjini,Mtwara,Tanzania,+255 62 430 822,info@mfundisipublica.co.tz,www.mfundisipublica.co.tz,2015,Kidini
+232,Vingunguti Publications,"Nyumba 65, Hurumzi Street",Mjini,Kusini Pemba,Tanzania,+255 75 213 399,info@vingungutipubli.co.tz,www.vingungutipubli.co.tz,1979,Asilia
+233,Kabati Press,"House 92, Julius Nyerere Drive",Mjini,Kigoma,Tanzania,+255 63 243 273,info@kabatipress.co.tz,www.kabatipress.co.tz,2011,Asilia
+234,Lekule Publications,"House 320, Lugalo Street",Mjini,Kusini Unguja,Tanzania,+255 71 931 681,info@lekulepublicati.co.tz,www.lekulepublicati.co.tz,1987,Watoto
+235,Mtoni Press,"Nyumba 454, Bagamoyo Road",Mjini,Geita,Tanzania,+255 77 938 101,info@mtonipress.co.tz,www.mtonipress.co.tz,1993,Asilia
+236,Nditi Press,"House 82, Kenya Road",Mjini,Tabora,Tanzania,+255 69 233 932,info@nditipress.co.tz,www.nditipress.co.tz,1997,Huru
+237,Mvuvi Publications,"House 144, Mtema Street",Gulioni,Zanzibar,Tanzania,+255 62 891 433,info@mvuvipublicatio.co.tz,www.mvuvipublicatio.co.tz,1984,Kidini
+238,Mwandishi Press,"Nyumba 55, Market Street",Daraja Mbili,Tanga,Tanzania,+255 78 274 841,info@mwandishipress.co.tz,www.mwandishipress.co.tz,1978,Asilia
+239,Mfanyikazi Press,"Nyumba 5, Kajificheni Street",Mjini,Simiyu,Tanzania,+255 74 808 113,info@mfanyikazipress.co.tz,www.mfanyikazipress.co.tz,1993,Kiufundi
+240,Muigizaji Press,"House 240, Mtema Street",Mjini,Kaskazini Unguja,Tanzania,+255 71 185 640,info@muigizajipress.co.tz,www.muigizajipress.co.tz,2002,Elimu
+241,Chombo Publications,"House 364, Algeria Street",Shangani,Zanzibar,Tanzania,+255 74 556 537,info@chombopublicati.co.tz,www.chombopublicati.co.tz,1961,Watoto
+242,Mwilola Publications,"House 253, Mozambique Street",Mjini,Shinyanga,Tanzania,+255 67 855 127,info@mwilolapublicat.co.tz,www.mwilolapublicat.co.tz,1974,Huru
+243,Kapinga Press,"House 149, Morogoro Road",Jangwani,Dar es Salaam,Tanzania,+255 75 357 702,info@kapingapress.co.tz,www.kapingapress.co.tz,1995,Huru
+244,Mwansasu Press,"Nyumba 398, Nigeria Road",Mjini,Singida,Tanzania,+255 68 778 899,info@mwansasupress.co.tz,www.mwansasupress.co.tz,2002,Biashara
+245,Kawe Press,"Nyumba 364, Mwalimu Nyerere Road",Mjini,Rukwa,Tanzania,+255 74 501 245,info@kawepress.co.tz,www.kawepress.co.tz,2004,Asilia
+246,Mzizima Press,"House 112, Morogoro Road",Mjini,Kaskazini Unguja,Tanzania,+255 66 478 571,info@mzizimapress.co.tz,www.mzizimapress.co.tz,1966,Biashara
+247,Ilala Press,"Nyumba 372, Congo Street",Mjini,Pwani,Tanzania,+255 71 501 342,info@ilalapress.co.tz,www.ilalapress.co.tz,1983,Kidini
+248,Kipenzi Press,"Nyumba 99, Lyakuti Street",Mjini,Pwani,Tanzania,+255 71 251 152,info@kipenzipress.co.tz,www.kipenzipress.co.tz,2002,Biashara
+249,Mhariri Publications,"Nyumba 16, Oysterbay Drive",Mjini,Kaskazini Unguja,Tanzania,+255 76 859 225,info@mhariripublicat.co.tz,www.mhariripublicat.co.tz,2009,Elimu
+250,Mnazi Publications,"Nyumba 187, Uhuru Street",Mjini,Mjini Magharibi,Tanzania,+255 74 672 311,info@mnazipublicatio.co.tz,www.mnazipublicatio.co.tz,1995,Watoto
+251,Makota Press,"Nyumba 21, Lugalo Street",Chumbageni,Tanga,Tanzania,+255 65 486 512,info@makotapress.co.tz,www.makotapress.co.tz,1982,Biashara
+252,Mzizima Press,"Nyumba 239, Haile Selassie Road",Mjini,Njombe,Tanzania,+255 61 846 679,info@mzizimapress.co.tz,www.mzizimapress.co.tz,1975,Kidini
+253,Muuzaji Press,"Nyumba 471, Independence Avenue",Boma,Morogoro,Tanzania,+255 65 452 746,info@muuzajipress.co.tz,www.muuzajipress.co.tz,1962,Asilia
+254,Kessy Press,"Nyumba 336, Kenya Road",Njoro,Kilimanjaro,Tanzania,+255 71 338 469,info@kessypress.co.tz,www.kessypress.co.tz,2021,Biashara
+255,Mhandisi Publications,"House 466, Lyakuti Street",Ihumwa,Dodoma,Tanzania,+255 74 591 534,info@mhandisipublica.co.tz,www.mhandisipublica.co.tz,1975,Biashara
+256,Marandu Publications,"Nyumba 275, Egypt Road",Mjini,Kaskazini Unguja,Tanzania,+255 69 376 401,info@marandupublicat.co.tz,www.marandupublicat.co.tz,1990,Asilia
+257,Mwakilishi Press,"House 269, Kijitonyama Street",Mjini,Tabora,Tanzania,+255 78 743 306,info@mwakilishipress.co.tz,www.mwakilishipress.co.tz,1976,Kiufundi
+258,Kavishe Press,"Nyumba 257, Malindi Street",Kigamboni,Dar es Salaam,Tanzania,+255 61 967 513,info@kavishepress.co.tz,www.kavishepress.co.tz,1961,Kiufundi
+259,Kijiji Publications,"Nyumba 387, Kijitonyama Street",Mjini,Simiyu,Tanzania,+255 71 141 929,info@kijijipublicati.co.tz,www.kijijipublicati.co.tz,2021,Hadithi
+260,Kabwe Publications,"House 283, Yusuf Lule Road",Mjini,Mtwara,Tanzania,+255 74 220 423,info@kabwepublicatio.co.tz,www.kabwepublicatio.co.tz,1999,Biashara
+261,Mtaalamu Publications,"House 389, Gizenga Street",Ilemela,Mwanza,Tanzania,+255 78 264 758,info@mtaalamupublica.co.tz,www.mtaalamupublica.co.tz,1966,Watoto
+262,Mmbando Publications,"House 225, Tandamti Street",Mjini,Songwe,Tanzania,+255 66 542 451,info@mmbandopublicat.co.tz,www.mmbandopublicat.co.tz,2013,Watoto
+263,Kuoko Press,"Nyumba 209, Algeria Street",Mjini,Kusini Pemba,Tanzania,+255 66 404 342,info@kuokopress.co.tz,www.kuokopress.co.tz,2017,Kiufundi
+264,Mshonaji Publications,"House 179, Egypt Road",Mjini,Ruvuma,Tanzania,+255 76 697 534,info@mshonajipublica.co.tz,www.mshonajipublica.co.tz,1987,Elimu
+265,Lekule Press,"House 399, Mwalimu Nyerere Road",Daraja Mbili,Tanga,Tanzania,+255 78 677 666,info@lekulepress.co.tz,www.lekulepress.co.tz,2023,Biashara
+266,Kapinga Publications,"Nyumba 485, Independence Avenue",Mjini,Katavi,Tanzania,+255 77 486 153,info@kapingapublicat.co.tz,www.kapingapublicat.co.tz,1966,Watoto
+267,Kabudi Press,"House 54, Kajificheni Street",Upanga,Dar es Salaam,Tanzania,+255 76 803 776,info@kabudipress.co.tz,www.kabudipress.co.tz,1975,Kidini
+268,Mdegella Publications,"House 450, Lugalo Street",Central,Arusha,Tanzania,+255 76 312 897,info@mdegellapublica.co.tz,www.mdegellapublica.co.tz,2015,Kidini
+269,Mwakyusa Publications,"Nyumba 375, Tazara Road",Mjini,Mara,Tanzania,+255 62 322 124,info@mwakyusapublica.co.tz,www.mwakyusapublica.co.tz,1969,Asilia
+270,MjenziMkuu Press,"Nyumba 119, Jamhuri Street",Mjini,Njombe,Tanzania,+255 77 823 691,info@mjenzimkuupress.co.tz,www.mjenzimkuupress.co.tz,2004,Hadithi
+271,Kurasini Press,"House 487, Tazara Road",Mjini,Kaskazini Pemba,Tanzania,+255 66 502 717,info@kurasinipress.co.tz,www.kurasinipress.co.tz,2022,Biashara
+272,Mswahili Publications,"Nyumba 172, Nigeria Road",Buguruni,Dar es Salaam,Tanzania,+255 78 113 684,info@mswahilipublica.co.tz,www.mswahilipublica.co.tz,2016,Biashara
+273,Sharmarko Publications,"House 54, Kisutu Street",Mjini,Kagera,Tanzania,+255 66 670 939,info@sharmarkopublic.co.tz,www.sharmarkopublic.co.tz,2020,Kiufundi
+274,Mbagala Press,"House 359, Samora Avenue",Mjini,Kaskazini Pemba,Tanzania,+255 61 759 822,info@mbagalapress.co.tz,www.mbagalapress.co.tz,2006,Watoto
+275,Mtolea Publications,"House 58, Samora Avenue",Mjini,Geita,Tanzania,+255 69 762 171,info@mtoleapublicati.co.tz,www.mtoleapublicati.co.tz,2020,Hadithi
+276,Kibona Publications,"House 123, Kajificheni Street",Mjini,Singida,Tanzania,+255 71 191 875,info@kibonapublicati.co.tz,www.kibonapublicati.co.tz,2012,Kidini
+277,Mhina Press,"Nyumba 448, Zimbabwe Street",Mjini,Singida,Tanzania,+255 77 944 132,info@mhinapress.co.tz,www.mhinapress.co.tz,1981,Hadithi
+278,Mkumbukwa Press,"House 99, Sudan Street",Sakina,Arusha,Tanzania,+255 75 915 724,info@mkumbukwapress.co.tz,www.mkumbukwapress.co.tz,1986,Huru
+279,Mwimbaji Publications,"Nyumba 293, Tandamti Street",Mbabara,Dodoma,Tanzania,+255 74 692 140,info@mwimbajipublica.co.tz,www.mwimbajipublica.co.tz,1975,Kidini
+280,Mhando Press,"Nyumba 42, Mwalimu Nyerere Road",Mjini,Mtwara,Tanzania,+255 76 165 461,info@mhandopress.co.tz,www.mhandopress.co.tz,2008,Kidini
+281,Mtei Press,"Nyumba 375, Azania Street",Mbabara,Dodoma,Tanzania,+255 78 141 560,info@mteipress.co.tz,www.mteipress.co.tz,2015,Asilia
+282,Mallya Publications,"House 33, New Mkunazini Street",Mjini,Shinyanga,Tanzania,+255 66 129 870,info@mallyapublicati.co.tz,www.mallyapublicati.co.tz,2000,Biashara
+283,Mwandishi Publications,"Nyumba 405, Ali Hassan Mwinyi Road",Mjini,Kusini Unguja,Tanzania,+255 76 453 112,info@mwandishipublic.co.tz,www.mwandishipublic.co.tz,2000,Asilia
+284,Ununio Publications,"House 46, Mkunguni Street",Sukuma,Mwanza,Tanzania,+255 75 101 951,info@ununiopublicati.co.tz,www.ununiopublicati.co.tz,1974,Elimu
+285,Gongo la Mboto Publications,"House 205, Shangani Street",Mikocheni,Dar es Salaam,Tanzania,+255 77 198 301,info@gongolambotopub.co.tz,www.gongolambotopub.co.tz,1983,Huru
+286,Mmbando Press,"House 432, Algeria Street",Mjini,Katavi,Tanzania,+255 63 591 652,info@mmbandopress.co.tz,www.mmbandopress.co.tz,1977,Huru
+287,Mwamakula Publications,"House 224, Nachingwea Street",Mjini,Mtwara,Tanzania,+255 67 262 255,info@mwamakulapublic.co.tz,www.mwamakulapublic.co.tz,2002,Asilia
+288,Mzee Press,"Nyumba 441, Haile Selassie Road",Mjini,Simiyu,Tanzania,+255 74 411 767,info@mzeepress.co.tz,www.mzeepress.co.tz,2011,Biashara
+289,Kariakoo Publications,"House 267, Malindi Street",Mjini,Singida,Tanzania,+255 68 507 639,info@kariakoopublica.co.tz,www.kariakoopublica.co.tz,1964,Huru
+290,Mvulana Press,"House 430, Kenya Road",Mjini,Kusini Unguja,Tanzania,+255 63 977 486,info@mvulanapress.co.tz,www.mvulanapress.co.tz,2014,Huru
+291,Mwimbaji Press,"House 454, Kawawa Road",Mjini,Kagera,Tanzania,+255 65 523 575,info@mwimbajipress.co.tz,www.mwimbajipress.co.tz,1985,Kidini
+292,Mwangalizi Press,"House 363, Zimbabwe Street",Mjini,Kaskazini Unguja,Tanzania,+255 65 575 442,info@mwangalizipress.co.tz,www.mwangalizipress.co.tz,2007,Kiufundi
+293,Mwimbaji Press,"Nyumba 162, Bagamoyo Road",Mjini,Mara,Tanzania,+255 69 385 511,info@mwimbajipress.co.tz,www.mwimbajipress.co.tz,1969,Asilia
+294,Kinondoni Press,"House 80, Uhuru Street",Mjini,Shinyanga,Tanzania,+255 74 235 475,info@kinondonipress.co.tz,www.kinondonipress.co.tz,2000,Huru
+295,Msanidi Press,"House 399, Sokoine Drive",Mjini,Kaskazini Pemba,Tanzania,+255 77 226 117,info@msanidipress.co.tz,www.msanidipress.co.tz,1997,Asilia
+296,Mhande Press,"Nyumba 273, Mapinduzi Road",Moshi Mjini,Kilimanjaro,Tanzania,+255 62 783 761,info@mhandepress.co.tz,www.mhandepress.co.tz,1999,Watoto
+297,Msuya Publications,"House 232, Mansfield Street",Mjini,Kigoma,Tanzania,+255 76 727 569,info@msuyapublicatio.co.tz,www.msuyapublicatio.co.tz,1981,Elimu
+298,Mwageni Press,"Nyumba 482, Makongoro Road",Mjini,Shinyanga,Tanzania,+255 76 959 655,info@mwagenipress.co.tz,www.mwagenipress.co.tz,2000,Watoto
+299,Mchambuzi Press,"House 325, Samora Avenue",Mjini,Mjini Magharibi,Tanzania,+255 62 328 682,info@mchambuzipress.co.tz,www.mchambuzipress.co.tz,1966,Huru
+300,Lowassa Press,"Nyumba 208, Pugu Road",Mjini,Pwani,Tanzania,+255 76 774 949,info@lowassapress.co.tz,www.lowassapress.co.tz,1989,Asilia
+301,Mwalimu Publications,"House 181, Maktaba Street",Mazimbu,Morogoro,Tanzania,+255 76 270 351,info@mwalimupublicat.co.tz,www.mwalimupublicat.co.tz,1988,Huru
+302,Mrosso Press,"House 407, Mapinduzi Road",Msaranga,Kilimanjaro,Tanzania,+255 66 917 966,info@mrossopress.co.tz,www.mrossopress.co.tz,1983,Asilia
+303,Mwijage Press,"House 499, New Mkunazini Street",Mjini,Mara,Tanzania,+255 65 879 255,info@mwijagepress.co.tz,www.mwijagepress.co.tz,1987,Watoto
+304,Mkapa Press,"House 102, Samora Avenue",Sukuma,Mwanza,Tanzania,+255 74 345 933,info@mkapapress.co.tz,www.mkapapress.co.tz,2013,Watoto
+305,Lowassa Publications,"Nyumba 129, Maktaba Street",Mjini,Simiyu,Tanzania,+255 66 972 183,info@lowassapublicat.co.tz,www.lowassapublicat.co.tz,1984,Watoto
+306,Mwanasheria Press,"House 19, Mandela Road",Lugalo,Morogoro,Tanzania,+255 65 730 792,info@mwanasheriapres.co.tz,www.mwanasheriapres.co.tz,1962,Asilia
+307,Vingunguti Press,"House 171, Mwalimu Nyerere Road",Mpunguzi,Dodoma,Tanzania,+255 66 847 597,info@vingungutipress.co.tz,www.vingungutipress.co.tz,1976,Huru
+308,Kibona Publications,"House 256, New Mkunazini Street",Mjini,Ruvuma,Tanzania,+255 75 281 601,info@kibonapublicati.co.tz,www.kibonapublicati.co.tz,1967,Asilia
+309,Chang'ombe Publications,"House 447, Mapinduzi Road",Mjini,Simiyu,Tanzania,+255 78 895 283,info@chang'ombepubli.co.tz,www.chang'ombepubli.co.tz,2021,Asilia
+310,Msimamizi Press,"House 248, Kawawa Road",Mkwawa,Iringa,Tanzania,+255 67 133 192,info@msimamizipress.co.tz,www.msimamizipress.co.tz,1965,Kidini
+311,Mtoni Press,"House 472, Rubya Road",Mjini,Kaskazini Unguja,Tanzania,+255 62 886 832,info@mtonipress.co.tz,www.mtonipress.co.tz,1963,Watoto
+312,Tandale Publications,"Nyumba 149, Bagamoyo Road",Mjini,Geita,Tanzania,+255 67 216 541,info@tandalepublicat.co.tz,www.tandalepublicat.co.tz,2018,Kidini
+313,Lekule Press,"House 153, Nkrumah Street",Mjini,Kaskazini Pemba,Tanzania,+255 78 276 560,info@lekulepress.co.tz,www.lekulepress.co.tz,1985,Biashara
+314,Mhasibu Press,"Nyumba 93, Kisutu Street",Mjini,Mara,Tanzania,+255 71 162 131,info@mhasibupress.co.tz,www.mhasibupress.co.tz,2021,Elimu
+315,Mkuu Press,"House 435, Ghana Road",Mjini,Mjini Magharibi,Tanzania,+255 75 213 826,info@mkuupress.co.tz,www.mkuupress.co.tz,1973,Kiufundi
+316,Mvita Press,"House 119, Market Street",Mjini,Geita,Tanzania,+255 75 674 989,info@mvitapress.co.tz,www.mvitapress.co.tz,1981,Huru
+317,Lekule Press,"House 436, Libya Street",Mjini,Katavi,Tanzania,+255 77 150 192,info@lekulepress.co.tz,www.lekulepress.co.tz,1963,Watoto
+318,Mtoni Publications,"House 99, Hurumzi Street",Malindi,Zanzibar,Tanzania,+255 68 790 107,info@mtonipublicatio.co.tz,www.mtonipublicatio.co.tz,1997,Kiufundi
+319,Mvuvi Press,"House 265, Rubya Road",Gangilonga,Iringa,Tanzania,+255 61 379 563,info@mvuvipress.co.tz,www.mvuvipress.co.tz,1972,Watoto
+320,Ngatula Publications,"Nyumba 48, Maktaba Street",Mjini,Kusini Unguja,Tanzania,+255 66 620 282,info@ngatulapublicat.co.tz,www.ngatulapublicat.co.tz,1995,Asilia
+321,Mnazi Press,"House 303, Mandela Road",Buhongwa,Mwanza,Tanzania,+255 76 652 910,info@mnazipress.co.tz,www.mnazipress.co.tz,1979,Kidini
+322,Sokoine Publications,"Nyumba 90, Mansfield Street",Mjini,Rukwa,Tanzania,+255 63 796 279,info@sokoinepublicat.co.tz,www.sokoinepublicat.co.tz,1964,Kiufundi
+323,Vingunguti Press,"House 435, Independence Avenue",Mjini,Kigoma,Tanzania,+255 75 689 848,info@vingungutipress.co.tz,www.vingungutipress.co.tz,1990,Asilia
+324,Segerea Press,"House 412, Hurumzi Street",Magomeni,Dar es Salaam,Tanzania,+255 65 493 597,info@segereapress.co.tz,www.segereapress.co.tz,1962,Huru
+325,Mpeli Press,"Nyumba 20, Hurumzi Street",Mjini,Kaskazini Unguja,Tanzania,+255 75 520 491,info@mpelipress.co.tz,www.mpelipress.co.tz,1967,Biashara
+326,Mpeli Publications,"Nyumba 340, Rubya Road",Mjini,Kusini Pemba,Tanzania,+255 63 436 195,info@mpelipublicatio.co.tz,www.mpelipublicatio.co.tz,1987,Kidini
+327,Mchoro Press,"Nyumba 463, Kisutu Street",Mjini,Mara,Tanzania,+255 74 156 666,info@mchoropress.co.tz,www.mchoropress.co.tz,2003,Huru
+328,Chiduo Press,"Nyumba 345, Gizenga Street",Sombetini,Arusha,Tanzania,+255 77 188 368,info@chiduopress.co.tz,www.chiduopress.co.tz,1982,Huru
+329,Mbowe Press,"House 25, Mwalimu Nyerere Road",Mjini,Kusini Unguja,Tanzania,+255 71 406 976,info@mbowepress.co.tz,www.mbowepress.co.tz,1968,Kiufundi
+330,Mndolwa Publications,"House 226, Mansfield Street",Mjini,Kigoma,Tanzania,+255 75 732 643,info@mndolwapublicat.co.tz,www.mndolwapublicat.co.tz,1984,Hadithi
+331,Kinondoni Press,"House 456, Oysterbay Drive",Olasiti,Arusha,Tanzania,+255 65 706 410,info@kinondonipress.co.tz,www.kinondonipress.co.tz,1961,Elimu
+332,Mswahili Publications,"Nyumba 258, Kajificheni Street",Mji Mpya,Kilimanjaro,Tanzania,+255 71 607 110,info@mswahilipublica.co.tz,www.mswahilipublica.co.tz,2004,Asilia
+333,Mkumbukwa Publications,"Nyumba 193, Kajificheni Street",Mjini,Kusini Pemba,Tanzania,+255 63 593 251,info@mkumbukwapublic.co.tz,www.mkumbukwapublic.co.tz,1973,Huru
+334,Mbezi Publications,"Nyumba 437, Kenya Road",Mjini,Singida,Tanzania,+255 75 903 209,info@mbezipublicatio.co.tz,www.mbezipublicatio.co.tz,1990,Huru
+335,Kisutu Publications,"Nyumba 303, Makongoro Road",Mjini,Kaskazini Unguja,Tanzania,+255 74 477 357,info@kisutupublicati.co.tz,www.kisutupublicati.co.tz,1965,Kiufundi
+336,Sharmarko Press,"House 325, Mandela Road",Kivukoni,Dar es Salaam,Tanzania,+255 67 522 612,info@sharmarkopress.co.tz,www.sharmarkopress.co.tz,1987,Kiufundi
+337,Mwakibete Publications,"House 459, Gizenga Street",Mjini,Njombe,Tanzania,+255 78 417 256,info@mwakibetepublic.co.tz,www.mwakibetepublic.co.tz,1984,Kidini
+338,Mfanyikazi Press,"Nyumba 235, Gizenga Street",Mjini,Kusini Unguja,Tanzania,+255 68 868 809,info@mfanyikazipress.co.tz,www.mfanyikazipress.co.tz,1994,Biashara
+339,Mhariri Press,"House 425, Mtema Street",Zuzu,Dodoma,Tanzania,+255 63 278 312,info@mhariripress.co.tz,www.mhariripress.co.tz,2009,Kidini
+340,MpigaPicha Publications,"Nyumba 234, Sudan Street",Mjini,Geita,Tanzania,+255 71 564 535,info@mpigapichapubli.co.tz,www.mpigapichapubli.co.tz,2005,Asilia
+341,Mhina Press,"House 392, Mozambique Street",Stone Town,Zanzibar,Tanzania,+255 62 905 481,info@mhinapress.co.tz,www.mhinapress.co.tz,1965,Huru
+342,Mlalazi Publications,"Nyumba 156, Bagamoyo Road",Ngamiani,Tanga,Tanzania,+255 65 188 995,info@mlalazipublicat.co.tz,www.mlalazipublicat.co.tz,1993,Watoto
+343,Mwamakula Publications,"Nyumba 366, Tazara Road",Mjini,Lindi,Tanzania,+255 76 750 585,info@mwamakulapublic.co.tz,www.mwamakulapublic.co.tz,2020,Elimu
+344,Laiser Press,"Nyumba 329, Jamhuri Street",Rau,Kilimanjaro,Tanzania,+255 61 208 803,info@laiserpress.co.tz,www.laiserpress.co.tz,1969,Asilia
+345,Mzizima Publications,"House 287, Uhuru Street",Mjini,Mara,Tanzania,+255 65 205 276,info@mzizimapublicat.co.tz,www.mzizimapublicat.co.tz,2002,Watoto
+346,Mbagala Press,"House 459, Lumumba Street",Mjini,Pwani,Tanzania,+255 68 447 695,info@mbagalapress.co.tz,www.mbagalapress.co.tz,2009,Hadithi
+347,Mwendeshaji Publications,"House 350, Samora Avenue",Mjini,Kigoma,Tanzania,+255 65 730 578,info@mwendeshajipubl.co.tz,www.mwendeshajipubl.co.tz,2006,Hadithi
+348,Luhogo Publications,"House 328, New Mkunazini Street",Mjini,Lindi,Tanzania,+255 68 607 587,info@luhogopublicati.co.tz,www.luhogopublicati.co.tz,1966,Elimu
+349,Mwakyusa Publications,"House 429, Kenya Road",Mjini,Kaskazini Pemba,Tanzania,+255 68 604 738,info@mwakyusapublica.co.tz,www.mwakyusapublica.co.tz,2004,Kidini
+350,Mkulima Publications,"House 414, Nachingwea Street",Mjini,Njombe,Tanzania,+255 65 518 378,info@mkulimapublicat.co.tz,www.mkulimapublicat.co.tz,1995,Kidini
+351,Kahindo Publications,"Nyumba 223, Haile Selassie Road",Mjini,Shinyanga,Tanzania,+255 66 753 434,info@kahindopublicat.co.tz,www.kahindopublicat.co.tz,1996,Biashara
+352,Mbowe Publications,"House 99, Lugalo Street",Mjini,Singida,Tanzania,+255 69 441 470,info@mbowepublicatio.co.tz,www.mbowepublicatio.co.tz,2015,Elimu
+353,Kapinga Publications,"Nyumba 27, Bagamoyo Road",Mjini,Kusini Pemba,Tanzania,+255 74 729 729,info@kapingapublicat.co.tz,www.kapingapublicat.co.tz,2003,Huru
+354,Mnunuzi Publications,"Nyumba 462, Uhuru Street",Mjini,Kaskazini Unguja,Tanzania,+255 74 459 533,info@mnunuzipublicat.co.tz,www.mnunuzipublicat.co.tz,2007,Hadithi
+355,Mtaalamu Press,"House 206, Kajificheni Street",Uhuru,Dodoma,Tanzania,+255 66 667 600,info@mtaalamupress.co.tz,www.mtaalamupress.co.tz,1989,Hadithi
+356,Mwageni Publications,"Nyumba 237, Jamhuri Street",Luchelele,Mwanza,Tanzania,+255 65 270 360,info@mwagenipublicat.co.tz,www.mwagenipublicat.co.tz,2011,Asilia
+357,Mfuga Press,"Nyumba 330, Mapinduzi Road",KCM,Kilimanjaro,Tanzania,+255 78 706 559,info@mfugapress.co.tz,www.mfugapress.co.tz,2005,Watoto
+358,Mndolwa Press,"House 265, Nkrumah Street",Mjini,Songwe,Tanzania,+255 62 815 539,info@mndolwapress.co.tz,www.mndolwapress.co.tz,1970,Biashara
+359,Sharmarko Press,"House 162, India Street",Mjini,Ruvuma,Tanzania,+255 74 494 835,info@sharmarkopress.co.tz,www.sharmarkopress.co.tz,2005,Biashara
+360,Mchoro Publications,"House 446, Pugu Road",Mjini,Shinyanga,Tanzania,+255 66 396 511,info@mchoropublicati.co.tz,www.mchoropublicati.co.tz,1992,Huru
+361,Mfundisi Press,"House 259, Mkwepu Street",Mjini,Lindi,Tanzania,+255 67 543 927,info@mfundisipress.co.tz,www.mfundisipress.co.tz,2000,Huru
+362,Mwakyusa Press,"Nyumba 53, Mansfield Street",Mjini,Ruvuma,Tanzania,+255 66 452 724,info@mwakyusapress.co.tz,www.mwakyusapress.co.tz,1968,Huru
+363,Chiduo Press,"Nyumba 389, Vuga Street",Mjini,Njombe,Tanzania,+255 78 849 931,info@chiduopress.co.tz,www.chiduopress.co.tz,2004,Elimu
+364,Kabati Publications,"House 171, Zimbabwe Street",Mji Mpya,Kilimanjaro,Tanzania,+255 71 515 445,info@kabatipublicati.co.tz,www.kabatipublicati.co.tz,1985,Watoto
+365,Matiku Press,"Nyumba 180, Mandela Road",Daraja Mbili,Tanga,Tanzania,+255 76 478 709,info@matikupress.co.tz,www.matikupress.co.tz,1989,Kiufundi
+366,Mwakyusa Press,"Nyumba 333, Independence Avenue",Mjini,Kagera,Tanzania,+255 75 679 517,info@mwakyusapress.co.tz,www.mwakyusapress.co.tz,1995,Kidini
+367,Matiku Publications,"House 279, Mirambo Street",Moshi Mjini,Kilimanjaro,Tanzania,+255 65 314 497,info@matikupublicati.co.tz,www.matikupublicati.co.tz,1972,Hadithi
+368,Mbadala Publications,"House 65, Kisutu Street",Mjini,Mara,Tanzania,+255 65 114 710,info@mbadalapublicat.co.tz,www.mbadalapublicat.co.tz,2015,Watoto
+369,Mwandosya Press,"Nyumba 1, Maktaba Street",Temeke,Dar es Salaam,Tanzania,+255 66 266 649,info@mwandosyapress.co.tz,www.mwandosyapress.co.tz,2018,Huru
+370,Mhina Publications,"House 314, Tazara Road",Mjini,Kaskazini Unguja,Tanzania,+255 67 729 357,info@mhinapublicatio.co.tz,www.mhinapublicatio.co.tz,1989,Kidini
+371,Chang'ombe Publications,"Nyumba 293, Chang'ombe Road",Mjini,Mara,Tanzania,+255 61 718 171,info@chang'ombepubli.co.tz,www.chang'ombepubli.co.tz,1987,Watoto
+372,Kessy Publications,"Nyumba 347, Congo Street",Uhuru,Dodoma,Tanzania,+255 61 566 312,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,2011,Asilia
+373,Mwandishi Publications,"House 310, Kenya Road",Maweni,Tanga,Tanzania,+255 61 677 109,info@mwandishipublic.co.tz,www.mwandishipublic.co.tz,2005,Hadithi
+374,Mkenda Publications,"House 56, Vuga Street",Mjini,Kusini Unguja,Tanzania,+255 62 491 272,info@mkendapublicati.co.tz,www.mkendapublicati.co.tz,1967,Biashara
+375,Mwakyanjala Publications,"House 75, Independence Avenue",Mjini,Shinyanga,Tanzania,+255 75 911 186,info@mwakyanjalapubl.co.tz,www.mwakyanjalapubl.co.tz,1997,Watoto
+376,Malima Publications,"House 385, Ali Hassan Mwinyi Road",Mjini,Kagera,Tanzania,+255 69 104 708,info@malimapublicati.co.tz,www.malimapublicati.co.tz,2018,Hadithi
+377,Tegeta Press,"Nyumba 383, Mkwepu Street",Mjini,Kusini Pemba,Tanzania,+255 61 987 553,info@tegetapress.co.tz,www.tegetapress.co.tz,1981,Elimu
+378,Mkapa Press,"House 179, Bagamoyo Road",Mjini,Kaskazini Pemba,Tanzania,+255 66 373 744,info@mkapapress.co.tz,www.mkapapress.co.tz,2023,Hadithi
+379,Msuya Publications,"House 343, India Street",Ihumwa,Dodoma,Tanzania,+255 65 479 300,info@msuyapublicatio.co.tz,www.msuyapublicatio.co.tz,1998,Kiufundi
+380,Mwalongo Press,"House 92, Kijitonyama Street",Itende,Mbeya,Tanzania,+255 68 992 233,info@mwalongopress.co.tz,www.mwalongopress.co.tz,1998,Biashara
+381,Kessy Publications,"House 315, Kijitonyama Street",Mjini,Songwe,Tanzania,+255 77 301 868,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,1987,Asilia
+382,Mwandishi Publications,"Nyumba 5, Mwalimu Nyerere Road",Mjini,Geita,Tanzania,+255 76 708 774,info@mwandishipublic.co.tz,www.mwandishipublic.co.tz,1998,Hadithi
+383,Kiwango Press,"House 324, Egypt Road",Mjini,Katavi,Tanzania,+255 76 117 635,info@kiwangopress.co.tz,www.kiwangopress.co.tz,1984,Kidini
+384,Kariakoo Press,"Nyumba 426, Yusuf Lule Road",Mjini,Njombe,Tanzania,+255 74 108 304,info@kariakoopress.co.tz,www.kariakoopress.co.tz,2011,Hadithi
+385,Mbowe Press,"Nyumba 405, Mansfield Street",Mjini,Pwani,Tanzania,+255 62 911 370,info@mbowepress.co.tz,www.mbowepress.co.tz,2000,Hadithi
+386,Kariakoo Press,"House 340, Kenya Road",Mjini,Mjini Magharibi,Tanzania,+255 75 924 730,info@kariakoopress.co.tz,www.kariakoopress.co.tz,2010,Elimu
+387,Kabudi Press,"House 385, Mandela Road",Mjini,Rukwa,Tanzania,+255 61 128 897,info@kabudipress.co.tz,www.kabudipress.co.tz,1996,Asilia
+388,Luvanda Publications,"House 21, Rubya Road",Mjini,Kagera,Tanzania,+255 74 861 285,info@luvandapublicat.co.tz,www.luvandapublicat.co.tz,1972,Hadithi
+389,Mtoni Publications,"House 369, Shangani Street",Mjini,Njombe,Tanzania,+255 77 956 817,info@mtonipublicatio.co.tz,www.mtonipublicatio.co.tz,1997,Asilia
+390,Mhina Press,"Nyumba 112, Congo Street",Mjini,Mara,Tanzania,+255 71 872 879,info@mhinapress.co.tz,www.mhinapress.co.tz,2007,Biashara
+391,Kimaro Publications,"House 274, Mapinduzi Road",Mjini,Ruvuma,Tanzania,+255 71 381 545,info@kimaropublicati.co.tz,www.kimaropublicati.co.tz,1972,Huru
+392,Kabwe Publications,"House 160, Congo Street",Ruaha,Iringa,Tanzania,+255 65 478 930,info@kabwepublicatio.co.tz,www.kabwepublicatio.co.tz,1977,Hadithi
+393,Kijiji Press,"Nyumba 450, Kenya Road",Buguruni,Dar es Salaam,Tanzania,+255 74 501 725,info@kijijipress.co.tz,www.kijijipress.co.tz,1961,Kiufundi
+394,Sheshe Publications,"Nyumba 43, India Street",Mjini,Songwe,Tanzania,+255 78 623 463,info@sheshepublicati.co.tz,www.sheshepublicati.co.tz,2019,Biashara
+395,Mvulana Publications,"Nyumba 92, Tazara Road",Mjini,Kaskazini Unguja,Tanzania,+255 78 511 946,info@mvulanapublicat.co.tz,www.mvulanapublicat.co.tz,2005,Huru
+396,Ngatuni Publications,"Nyumba 413, Malindi Street",Mjini,Kagera,Tanzania,+255 71 435 513,info@ngatunipublicat.co.tz,www.ngatunipublicat.co.tz,2001,Asilia
+397,Buguruni Press,"House 405, Egypt Road",Mjini,Kigoma,Tanzania,+255 71 449 322,info@bugurunipress.co.tz,www.bugurunipress.co.tz,2007,Watoto
+398,Mshauri Publications,"Nyumba 260, Shangani Street",Kikuyu,Dodoma,Tanzania,+255 75 252 116,info@mshauripublicat.co.tz,www.mshauripublicat.co.tz,1961,Huru
+399,Rwebangira Press,"House 261, Vuga Street",Kivukoni,Dar es Salaam,Tanzania,+255 69 242 726,info@rwebangirapress.co.tz,www.rwebangirapress.co.tz,2012,Elimu
+400,MwalimuKiongozi Press,"Nyumba 137, Tazara Road",Mjini,Geita,Tanzania,+255 68 818 514,info@mwalimukiongozi.co.tz,www.mwalimukiongozi.co.tz,1977,Kiufundi
+401,Mzizima Publications,"House 296, Kajificheni Street",Mjini,Shinyanga,Tanzania,+255 63 855 592,info@mzizimapublicat.co.tz,www.mzizimapublicat.co.tz,2015,Watoto
+402,Magomeni Publications,"Nyumba 328, Morogoro Road",Mjini,Ruvuma,Tanzania,+255 61 549 391,info@magomenipublica.co.tz,www.magomenipublica.co.tz,2005,Huru
+403,Mwijage Press,"House 266, Kajificheni Street",Mzizima,Tanga,Tanzania,+255 71 335 210,info@mwijagepress.co.tz,www.mwijagepress.co.tz,1988,Hadithi
+404,Mhande Publications,"House 8, Mkunguni Street",Mjini,Kaskazini Pemba,Tanzania,+255 78 812 365,info@mhandepublicati.co.tz,www.mhandepublicati.co.tz,1993,Biashara
+405,Sokoine Press,"Nyumba 467, New Mkunazini Street",Mjini,Shinyanga,Tanzania,+255 78 942 724,info@sokoinepress.co.tz,www.sokoinepress.co.tz,1974,Elimu
+406,Mroi Press,"House 292, Egypt Road",Kirumba,Mwanza,Tanzania,+255 65 197 778,info@mroipress.co.tz,www.mroipress.co.tz,1971,Kiufundi
+407,Kisutu Press,"House 174, Market Street",Mjini,Ruvuma,Tanzania,+255 68 883 872,info@kisutupress.co.tz,www.kisutupress.co.tz,1979,Kidini
+408,Mbezi Publications,"House 126, Mwalimu Nyerere Road",Mjini,Rukwa,Tanzania,+255 67 812 467,info@mbezipublicatio.co.tz,www.mbezipublicatio.co.tz,1972,Elimu
+409,Kurasini Publications,"House 398, Ghana Road",Mjini,Katavi,Tanzania,+255 65 748 760,info@kurasinipublica.co.tz,www.kurasinipublica.co.tz,1991,Asilia
+410,Mgaza Publications,"House 66, Zimbabwe Street",Mjini,Kaskazini Unguja,Tanzania,+255 62 402 934,info@mgazapublicatio.co.tz,www.mgazapublicatio.co.tz,1998,Biashara
+411,Mkuu Publications,"Nyumba 420, Rubya Road",Mjini,Njombe,Tanzania,+255 77 200 848,info@mkuupublication.co.tz,www.mkuupublication.co.tz,1970,Kidini
+412,Mfanyikazi Publications,"House 171, Zimbabwe Street",Mjini,Lindi,Tanzania,+255 74 710 386,info@mfanyikazipubli.co.tz,www.mfanyikazipubli.co.tz,2023,Hadithi
+413,Mtei Press,"Nyumba 265, Kajificheni Street",Sakina,Arusha,Tanzania,+255 62 383 701,info@mteipress.co.tz,www.mteipress.co.tz,1987,Hadithi
+414,Mtei Press,"House 186, Makongoro Road",Mjini,Geita,Tanzania,+255 67 978 325,info@mteipress.co.tz,www.mteipress.co.tz,2006,Watoto
+415,Mdegella Press,"Nyumba 198, Zimbabwe Street",Mabatini,Mwanza,Tanzania,+255 66 277 312,info@mdegellapress.co.tz,www.mdegellapress.co.tz,1985,Biashara
+416,Tegeta Press,"House 319, Julius Nyerere Drive",Mjini,Kusini Pemba,Tanzania,+255 69 923 501,info@tegetapress.co.tz,www.tegetapress.co.tz,1996,Biashara
+417,Mwalongo Publications,"House 132, Makongoro Road",Mjini,Rukwa,Tanzania,+255 71 859 350,info@mwalongopublica.co.tz,www.mwalongopublica.co.tz,2004,Biashara
+418,Msimamizi Publications,"Nyumba 449, Mirambo Street",Mjini,Pwani,Tanzania,+255 77 489 886,info@msimamizipublic.co.tz,www.msimamizipublic.co.tz,1970,Kiufundi
+419,Kessy Publications,"House 62, Lumumba Street",Mjini,Mtwara,Tanzania,+255 61 814 165,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,1983,Hadithi
+420,Muuguzi Press,"Nyumba 10, Maktaba Street",Mjini,Tabora,Tanzania,+255 71 159 500,info@muuguzipress.co.tz,www.muuguzipress.co.tz,1973,Kidini
+421,Buguruni Press,"Nyumba 311, Nkrumah Street",Mjini,Mjini Magharibi,Tanzania,+255 66 276 777,info@bugurunipress.co.tz,www.bugurunipress.co.tz,1981,Kidini
+422,Mwendeshaji Publications,"Nyumba 494, Ghana Road",Kigamboni,Dar es Salaam,Tanzania,+255 65 123 640,info@mwendeshajipubl.co.tz,www.mwendeshajipubl.co.tz,1962,Asilia
+423,Mwakibete Press,"House 246, Nigeria Road",Mjini,Singida,Tanzania,+255 77 642 642,info@mwakibetepress.co.tz,www.mwakibetepress.co.tz,1992,Asilia
+424,Mnunuzi Publications,"House 475, Mirambo Street",Mjini,Songwe,Tanzania,+255 63 784 364,info@mnunuzipublicat.co.tz,www.mnunuzipublicat.co.tz,1988,Huru
+425,Muro Publications,"Nyumba 498, Jamhuri Street",Mjini,Mara,Tanzania,+255 77 599 905,info@muropublication.co.tz,www.muropublication.co.tz,1963,Hadithi
+426,Tandale Press,"Nyumba 36, Mtema Street",Mjini,Kagera,Tanzania,+255 66 194 234,info@tandalepress.co.tz,www.tandalepress.co.tz,1987,Watoto
+427,Oysterbay Press,"Nyumba 430, Kajificheni Street",Lugalo,Morogoro,Tanzania,+255 68 525 831,info@oysterbaypress.co.tz,www.oysterbaypress.co.tz,1971,Biashara
+428,Mchoraji Press,"House 452, Kenya Road",Uhuru,Dodoma,Tanzania,+255 68 279 115,info@mchorajipress.co.tz,www.mchorajipress.co.tz,1973,Huru
+429,Mndolwa Press,"Nyumba 340, Independence Avenue",Soweto,Kilimanjaro,Tanzania,+255 61 895 109,info@mndolwapress.co.tz,www.mndolwapress.co.tz,1981,Biashara
+430,Mzizima Press,"Nyumba 155, Kijitonyama Street",Mjini,Njombe,Tanzania,+255 75 947 919,info@mzizimapress.co.tz,www.mzizimapress.co.tz,1961,Hadithi
+431,Mkumbukwa Press,"Nyumba 398, Sokoine Drive",Mjini,Mjini Magharibi,Tanzania,+255 74 425 542,info@mkumbukwapress.co.tz,www.mkumbukwapress.co.tz,1991,Biashara
+432,Mallya Press,"House 22, Yusuf Lule Road",Mjini,Mjini Magharibi,Tanzania,+255 67 401 463,info@mallyapress.co.tz,www.mallyapress.co.tz,1978,Biashara
+433,Mwakyusa Press,"House 289, Mwalimu Nyerere Road",Mjini,Ruvuma,Tanzania,+255 68 828 580,info@mwakyusapress.co.tz,www.mwakyusapress.co.tz,1976,Huru
+434,Mfundisi Press,"Nyumba 36, Mapinduzi Road",Msaranga,Kilimanjaro,Tanzania,+255 78 338 836,info@mfundisipress.co.tz,www.mfundisipress.co.tz,2001,Kiufundi
+435,Kawe Publications,"House 178, Kawawa Road",Mjini,Pwani,Tanzania,+255 61 989 262,info@kawepublication.co.tz,www.kawepublication.co.tz,2010,Watoto
+436,Macha Press,"Nyumba 96, Ghana Road",Mjini,Kigoma,Tanzania,+255 68 498 243,info@machapress.co.tz,www.machapress.co.tz,2016,Watoto
+437,Mlalazi Publications,"House 88, Bagamoyo Road",Mjini,Geita,Tanzania,+255 78 746 748,info@mlalazipublicat.co.tz,www.mlalazipublicat.co.tz,2021,Asilia
+438,Kibona Press,"House 477, Malindi Street",Gangilonga,Iringa,Tanzania,+255 61 898 119,info@kibonapress.co.tz,www.kibonapress.co.tz,1991,Asilia
+439,Kahindo Press,"Nyumba 316, Ghana Road",Mjini,Lindi,Tanzania,+255 66 277 796,info@kahindopress.co.tz,www.kahindopress.co.tz,2005,Kidini
+440,Marandu Press,"House 208, Hurumzi Street",Mjini,Katavi,Tanzania,+255 63 448 122,info@marandupress.co.tz,www.marandupress.co.tz,2001,Huru
+441,Mwansasu Press,"House 313, Mansfield Street",Mjini,Njombe,Tanzania,+255 61 124 773,info@mwansasupress.co.tz,www.mwansasupress.co.tz,2020,Watoto
+442,Mlimuka Publications,"Nyumba 432, Morogoro Road",Mjini,Ruvuma,Tanzania,+255 69 632 433,info@mlimukapublicat.co.tz,www.mlimukapublicat.co.tz,2005,Asilia
+443,Chang'ombe Press,"Nyumba 15, New Mkunazini Street",Mjini,Rukwa,Tanzania,+255 68 975 230,info@chang'ombepress.co.tz,www.chang'ombepress.co.tz,1966,Elimu
+444,Mswahili Publications,"House 430, Julius Nyerere Drive",Mjini,Ruvuma,Tanzania,+255 68 213 588,info@mswahilipublica.co.tz,www.mswahilipublica.co.tz,1978,Watoto
+445,Mhando Press,"House 45, Kajificheni Street",Mjini,Ruvuma,Tanzania,+255 75 231 130,info@mhandopress.co.tz,www.mhandopress.co.tz,1992,Elimu
+446,Saria Press,"Nyumba 154, Nachingwea Street",Mjini,Ruvuma,Tanzania,+255 67 760 734,info@sariapress.co.tz,www.sariapress.co.tz,1966,Asilia
+447,Segerea Press,"House 445, Congo Street",Mjini,Singida,Tanzania,+255 71 213 374,info@segereapress.co.tz,www.segereapress.co.tz,1992,Watoto
+448,Chiduo Press,"Nyumba 272, Zimbabwe Street",Mjini,Mara,Tanzania,+255 76 596 294,info@chiduopress.co.tz,www.chiduopress.co.tz,1961,Watoto
+449,Mwendeshaji Publications,"Nyumba 213, Mkwepu Street",Mjini,Kusini Unguja,Tanzania,+255 63 457 313,info@mwendeshajipubl.co.tz,www.mwendeshajipubl.co.tz,1975,Kiufundi
+450,Mtalii Press,"Nyumba 195, Haile Selassie Road",Central,Arusha,Tanzania,+255 65 633 454,info@mtaliipress.co.tz,www.mtaliipress.co.tz,2009,Watoto
+451,Mhasibu Press,"Nyumba 450, Mansfield Street",Tongoni,Tanga,Tanzania,+255 62 341 479,info@mhasibupress.co.tz,www.mhasibupress.co.tz,1969,Kiufundi
+452,Kuoko Publications,"Nyumba 238, Market Street",Mjini,Katavi,Tanzania,+255 77 657 535,info@kuokopublicatio.co.tz,www.kuokopublicatio.co.tz,2006,Huru
+453,Mwamakula Press,"House 394, Nachingwea Street",Mjini,Simiyu,Tanzania,+255 69 576 601,info@mwamakulapress.co.tz,www.mwamakulapress.co.tz,1998,Kiufundi
+454,Mfuga Publications,"Nyumba 302, Nachingwea Street",Kivukoni,Dar es Salaam,Tanzania,+255 65 725 271,info@mfugapublicatio.co.tz,www.mfugapublicatio.co.tz,2003,Watoto
+455,Ngatuni Publications,"House 475, Nachingwea Street",Mjini,Shinyanga,Tanzania,+255 62 928 706,info@ngatunipublicat.co.tz,www.ngatunipublicat.co.tz,1992,Elimu
+456,Macha Press,"Nyumba 291, Mkwepu Street",Ilemela,Mwanza,Tanzania,+255 68 212 444,info@machapress.co.tz,www.machapress.co.tz,1965,Huru
+457,Luhogo Publications,"Nyumba 435, Egypt Road",Mjini,Kaskazini Pemba,Tanzania,+255 77 901 909,info@luhogopublicati.co.tz,www.luhogopublicati.co.tz,2016,Elimu
+458,Mkumbukwa Press,"Nyumba 248, Shangani Street",Mjini,Rukwa,Tanzania,+255 63 141 547,info@mkumbukwapress.co.tz,www.mkumbukwapress.co.tz,1985,Kiufundi
+459,Lukamba Press,"House 474, Independence Avenue",Mjini,Kigoma,Tanzania,+255 69 755 604,info@lukambapress.co.tz,www.lukambapress.co.tz,1986,Watoto
+460,Mlalazi Publications,"Nyumba 213, Ghana Road",Mjini,Kigoma,Tanzania,+255 74 574 478,info@mlalazipublicat.co.tz,www.mlalazipublicat.co.tz,2008,Biashara
+461,Mfuko Press,"Nyumba 216, Nkrumah Street",Itende,Mbeya,Tanzania,+255 65 555 709,info@mfukopress.co.tz,www.mfukopress.co.tz,2018,Asilia
+462,Marandu Press,"Nyumba 263, New Mkunazini Street",Mjini,Tabora,Tanzania,+255 65 907 839,info@marandupress.co.tz,www.marandupress.co.tz,1962,Elimu
+463,Mbadala Press,"Nyumba 207, Uhuru Street",Mjini,Kaskazini Unguja,Tanzania,+255 63 889 917,info@mbadalapress.co.tz,www.mbadalapress.co.tz,1990,Huru
+464,Mwangalizi Press,"House 436, Congo Street",Mjini,Mtwara,Tanzania,+255 77 438 206,info@mwangalizipress.co.tz,www.mwangalizipress.co.tz,2008,Kidini
+465,Kawe Press,"Nyumba 347, Sokoine Drive",Uyole,Mbeya,Tanzania,+255 68 907 206,info@kawepress.co.tz,www.kawepress.co.tz,1986,Hadithi
+466,Mhina Publications,"Nyumba 339, Tazara Road",Kihonda,Morogoro,Tanzania,+255 65 542 612,info@mhinapublicatio.co.tz,www.mhinapublicatio.co.tz,2016,Kiufundi
+467,Msanidi Press,"House 95, Oysterbay Drive",Kijenge,Arusha,Tanzania,+255 68 142 191,info@msanidipress.co.tz,www.msanidipress.co.tz,1971,Watoto
+468,Kahama Press,"Nyumba 159, Zimbabwe Street",Mjini,Kigoma,Tanzania,+255 68 333 927,info@kahamapress.co.tz,www.kahamapress.co.tz,1989,Hadithi
+469,Mmbando Publications,"Nyumba 370, Kenya Road",Mjini,Singida,Tanzania,+255 62 282 310,info@mmbandopublicat.co.tz,www.mmbandopublicat.co.tz,2002,Hadithi
+470,Mfanyabiashara Publications,"Nyumba 363, Independence Avenue",Chwaka,Zanzibar,Tanzania,+255 75 476 335,info@mfanyabiasharap.co.tz,www.mfanyabiasharap.co.tz,2023,Biashara
+471,Zitto Publications,"Nyumba 171, Lyakuti Street",Mjini,Kusini Unguja,Tanzania,+255 69 255 127,info@zittopublicatio.co.tz,www.zittopublicatio.co.tz,1996,Elimu
+472,Mwakyembe Press,"Nyumba 107, Vuga Street",Mjini,Kaskazini Unguja,Tanzania,+255 69 638 620,info@mwakyembepress.co.tz,www.mwakyembepress.co.tz,1978,Huru
+473,Mbadala Publications,"Nyumba 37, Mtema Street",Mjini,Kaskazini Pemba,Tanzania,+255 62 884 941,info@mbadalapublicat.co.tz,www.mbadalapublicat.co.tz,1986,Kidini
+474,Kessy Publications,"Nyumba 72, Mansfield Street",Mjini,Kagera,Tanzania,+255 74 255 802,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,1967,Hadithi
+475,Mndolwa Publications,"Nyumba 101, Congo Street",Sakina,Arusha,Tanzania,+255 71 933 732,info@mndolwapublicat.co.tz,www.mndolwapublicat.co.tz,1987,Hadithi
+476,Mchambuzi Press,"Nyumba 442, Sokoine Drive",Kipawa,Dar es Salaam,Tanzania,+255 65 650 912,info@mchambuzipress.co.tz,www.mchambuzipress.co.tz,1969,Kidini
+477,Sheshe Publications,"House 310, Kisutu Street",Ihumwa,Dodoma,Tanzania,+255 61 177 799,info@sheshepublicati.co.tz,www.sheshepublicati.co.tz,2013,Biashara
+478,Mzee Press,"Nyumba 479, Algeria Street",Mjini,Rukwa,Tanzania,+255 71 871 162,info@mzeepress.co.tz,www.mzeepress.co.tz,1968,Huru
+479,Buguruni Publications,"House 280, Haile Selassie Road",Mjini,Shinyanga,Tanzania,+255 65 333 347,info@bugurunipublica.co.tz,www.bugurunipublica.co.tz,2021,Hadithi
+480,Mhande Publications,"Nyumba 353, Pugu Road",Mjini,Ruvuma,Tanzania,+255 77 955 604,info@mhandepublicati.co.tz,www.mhandepublicati.co.tz,2003,Watoto
+481,MwalimuKiongozi Publications,"Nyumba 158, Lumumba Street",Mjini,Kaskazini Pemba,Tanzania,+255 69 464 151,info@mwalimukiongozi.co.tz,www.mwalimukiongozi.co.tz,1986,Kidini
+482,Mikocheni Publications,"House 491, Nelson Mandela Road",Mjini,Pwani,Tanzania,+255 76 641 916,info@mikochenipublic.co.tz,www.mikochenipublic.co.tz,1995,Hadithi
+483,Mfanyabiashara Press,"House 320, Maktaba Street",Sisimba,Mbeya,Tanzania,+255 77 205 151,info@mfanyabiasharap.co.tz,www.mfanyabiasharap.co.tz,1996,Kidini
+484,Mcha Press,"Nyumba 255, Lugalo Street",Mjini,Tabora,Tanzania,+255 78 170 800,info@mchapress.co.tz,www.mchapress.co.tz,2021,Biashara
+485,Mtoni Publications,"House 186, Tazara Road",Chumbageni,Tanga,Tanzania,+255 71 291 989,info@mtonipublicatio.co.tz,www.mtonipublicatio.co.tz,1974,Watoto
+486,Ndagala Press,"Nyumba 217, Yusuf Lule Road",Mjini,Ruvuma,Tanzania,+255 62 857 255,info@ndagalapress.co.tz,www.ndagalapress.co.tz,2018,Biashara
+487,Muro Publications,"Nyumba 229, Lumumba Street",Sakina,Arusha,Tanzania,+255 74 695 582,info@muropublication.co.tz,www.muropublication.co.tz,1985,Kidini
+488,Kawe Press,"Nyumba 473, Azania Street",Mjini,Kusini Pemba,Tanzania,+255 67 982 243,info@kawepress.co.tz,www.kawepress.co.tz,1961,Watoto
+489,Temeke Publications,"House 498, Ghana Road",Malindi,Zanzibar,Tanzania,+255 68 329 102,info@temekepublicati.co.tz,www.temekepublicati.co.tz,1974,Hadithi
+490,Kiwango Press,"House 287, Mwalimu Nyerere Road",Kingolwira,Morogoro,Tanzania,+255 68 809 679,info@kiwangopress.co.tz,www.kiwangopress.co.tz,1962,Biashara
+491,Kariakoo Press,"House 209, Pugu Road",Luchelele,Mwanza,Tanzania,+255 77 781 849,info@kariakoopress.co.tz,www.kariakoopress.co.tz,1967,Kidini
+492,MpigaPicha Press,"House 147, Mandela Road",Mji Mkuu,Morogoro,Tanzania,+255 75 171 112,info@mpigapichapress.co.tz,www.mpigapichapress.co.tz,2007,Asilia
+493,Kahama Press,"Nyumba 91, Uhuru Street",Forest,Mbeya,Tanzania,+255 71 242 349,info@kahamapress.co.tz,www.kahamapress.co.tz,1994,Asilia
+494,Zitto Press,"Nyumba 319, Malindi Street",Mjini,Kaskazini Unguja,Tanzania,+255 69 699 598,info@zittopress.co.tz,www.zittopress.co.tz,1965,Kiufundi
+495,Mfundisi Press,"Nyumba 35, Mandela Road",Upanga,Dar es Salaam,Tanzania,+255 62 233 854,info@mfundisipress.co.tz,www.mfundisipress.co.tz,1963,Watoto
+496,Mvuvi Press,"Nyumba 367, Vuga Street",Mjini,Ruvuma,Tanzania,+255 75 679 748,info@mvuvipress.co.tz,www.mvuvipress.co.tz,2003,Kiufundi
+497,Mfuko Publications,"Nyumba 166, Kajificheni Street",Ruaha,Iringa,Tanzania,+255 66 535 911,info@mfukopublicatio.co.tz,www.mfukopublicatio.co.tz,2003,Elimu
+498,Kijitonyama Press,"House 206, Tandamti Street",Mjini,Simiyu,Tanzania,+255 67 717 903,info@kijitonyamapres.co.tz,www.kijitonyamapres.co.tz,1961,Watoto
+499,Mhubiri Publications,"Nyumba 188, Nachingwea Street",Nduli,Iringa,Tanzania,+255 76 190 679,info@mhubiripublicat.co.tz,www.mhubiripublicat.co.tz,2017,Watoto
+500,Mkumbukwa Publications,"Nyumba 433, Kajificheni Street",Mjini,Kusini Pemba,Tanzania,+255 68 420 841,info@mkumbukwapublic.co.tz,www.mkumbukwapublic.co.tz,1990,Asilia
+501,Kavishe Publications,"House 387, Chang'ombe Road",Mbagala,Dar es Salaam,Tanzania,+255 75 683 960,info@kavishepublicat.co.tz,www.kavishepublicat.co.tz,1987,Huru
+502,Kiwango Publications,"Nyumba 20, Vuga Street",Mjini,Ruvuma,Tanzania,+255 71 716 238,info@kiwangopublicat.co.tz,www.kiwangopublicat.co.tz,2000,Hadithi
+503,Mwakilishi Press,"House 470, Chang'ombe Road",Mjini,Kusini Pemba,Tanzania,+255 69 809 719,info@mwakilishipress.co.tz,www.mwakilishipress.co.tz,1988,Elimu
+504,Sheshe Publications,"Nyumba 480, Julius Nyerere Drive",Mjini,Mtwara,Tanzania,+255 76 887 736,info@sheshepublicati.co.tz,www.sheshepublicati.co.tz,2023,Biashara
+505,Mkwizu Publications,"Nyumba 426, New Mkunazini Street",Mazimbu,Morogoro,Tanzania,+255 77 382 804,info@mkwizupublicati.co.tz,www.mkwizupublicati.co.tz,1983,Kidini
+506,Kapinga Press,"House 8, Jamhuri Street",Mjini,Lindi,Tanzania,+255 71 667 508,info@kapingapress.co.tz,www.kapingapress.co.tz,1975,Kidini
+507,Mpeli Publications,"House 330, Mtema Street",Mjini,Mjini Magharibi,Tanzania,+255 78 867 372,info@mpelipublicatio.co.tz,www.mpelipublicatio.co.tz,1968,Kiufundi
+508,Kabudi Publications,"Nyumba 46, Haile Selassie Road",Mjini,Kusini Pemba,Tanzania,+255 65 740 433,info@kabudipublicati.co.tz,www.kabudipublicati.co.tz,1977,Kiufundi
+509,Mwalongo Publications,"Nyumba 322, Lumumba Street",Mjini,Kusini Unguja,Tanzania,+255 66 139 926,info@mwalongopublica.co.tz,www.mwalongopublica.co.tz,1972,Kidini
+510,Kessy Publications,"House 211, Yusuf Lule Road",Buhongwa,Mwanza,Tanzania,+255 68 801 196,info@kessypublicatio.co.tz,www.kessypublicatio.co.tz,1980,Biashara
+511,Chang'ombe Press,"Nyumba 116, Vuga Street",Kitwiru,Iringa,Tanzania,+255 76 650 849,info@chang'ombepress.co.tz,www.chang'ombepress.co.tz,1973,Asilia
+512,Mchoro Press,"House 232, Market Street",Mjini,Rukwa,Tanzania,+255 66 527 609,info@mchoropress.co.tz,www.mchoropress.co.tz,1993,Kiufundi
+513,Marealle Press,"House 258, Nigeria Road",Mjini,Simiyu,Tanzania,+255 67 890 165,info@mareallepress.co.tz,www.mareallepress.co.tz,1961,Elimu
+514,Oysterbay Publications,"House 411, Mansfield Street",Stone Town,Zanzibar,Tanzania,+255 78 192 379,info@oysterbaypublic.co.tz,www.oysterbaypublic.co.tz,2003,Hadithi
+515,Mmbando Publications,"House 326, Mozambique Street",Oysterbay,Dar es Salaam,Tanzania,+255 67 911 673,info@mmbandopublicat.co.tz,www.mmbandopublicat.co.tz,1975,Watoto
+516,Segerea Publications,"Nyumba 128, Lumumba Street",Tongoni,Tanga,Tanzania,+255 71 718 820,info@segereapublicat.co.tz,www.segereapublicat.co.tz,2003,Hadithi
+517,Mwakyembe Press,"House 192, Nigeria Road",Iyela,Mbeya,Tanzania,+255 77 628 670,info@mwakyembepress.co.tz,www.mwakyembepress.co.tz,1975,Hadithi
+518,Shirima Press,"House 312, Mkwepu Street",Mjini,Mara,Tanzania,+255 66 545 845,info@shirimapress.co.tz,www.shirimapress.co.tz,1984,Biashara
+519,Mwijage Publications,"Nyumba 325, Mapinduzi Road",Mjini,Kagera,Tanzania,+255 66 106 522,info@mwijagepublicat.co.tz,www.mwijagepublicat.co.tz,2022,Huru
+520,Kipenzi Publications,"House 333, India Street",Mjini,Katavi,Tanzania,+255 74 638 202,info@kipenzipublicat.co.tz,www.kipenzipublicat.co.tz,2019,Asilia
+521,Kabudi Press,"House 286, Lyakuti Street",Malindi,Zanzibar,Tanzania,+255 62 501 149,info@kabudipress.co.tz,www.kabudipress.co.tz,1990,Biashara
+522,Mfanyikazi Publications,"House 159, Egypt Road",Mjini,Mjini Magharibi,Tanzania,+255 76 743 659,info@mfanyikazipubli.co.tz,www.mfanyikazipubli.co.tz,1988,Huru
+523,Mtoni Publications,"House 196, Tazara Road",Luchelele,Mwanza,Tanzania,+255 65 164 318,info@mtonipublicatio.co.tz,www.mtonipublicatio.co.tz,2002,Asilia
+524,MwalimuKiongozi Publications,"Nyumba 354, Ali Hassan Mwinyi Road",Mjini,Singida,Tanzania,+255 69 785 204,info@mwalimukiongozi.co.tz,www.mwalimukiongozi.co.tz,1963,Kidini
+525,Mallya Press,"House 17, Ali Hassan Mwinyi Road",Nduli,Iringa,Tanzania,+255 61 810 112,info@mallyapress.co.tz,www.mallyapress.co.tz,1994,Biashara
+526,Buguruni Press,"Nyumba 233, Mandela Road",Mjini,Kaskazini Pemba,Tanzania,+255 65 829 828,info@bugurunipress.co.tz,www.bugurunipress.co.tz,1999,Kidini
+527,Nkya Publications,"Nyumba 181, Tandamti Street",Mjini,Njombe,Tanzania,+255 78 426 616,info@nkyapublication.co.tz,www.nkyapublication.co.tz,1976,Elimu
+528,Mhasibu Press,"House 492, Mirambo Street",Mjini,Simiyu,Tanzania,+255 69 751 638,info@mhasibupress.co.tz,www.mhasibupress.co.tz,2006,Watoto
+529,Mhariri Publications,"House 339, Maktaba Street",Mjini,Kaskazini Unguja,Tanzania,+255 71 890 811,info@mhariripublicat.co.tz,www.mhariripublicat.co.tz,2000,Kiufundi
+530,Mchambuzi Press,"Nyumba 16, Shangani Street",Mjini,Kusini Unguja,Tanzania,+255 62 104 662,info@mchambuzipress.co.tz,www.mchambuzipress.co.tz,2013,Huru
+531,Mkulima Publications,"House 319, Mozambique Street",Central,Arusha,Tanzania,+255 69 873 613,info@mkulimapublicat.co.tz,www.mkulimapublicat.co.tz,1995,Hadithi
+532,Mkenda Press,"House 201, Congo Street",Mjini,Lindi,Tanzania,+255 76 855 976,info@mkendapress.co.tz,www.mkendapress.co.tz,1990,Kiufundi
+533,Mwijage Press,"House 205, Vuga Street",Mjini,Rukwa,Tanzania,+255 76 665 767,info@mwijagepress.co.tz,www.mwijagepress.co.tz,1962,Kiufundi
+534,Mchoraji Publications,"Nyumba 228, Mandela Road",Mjini,Ruvuma,Tanzania,+255 69 296 814,info@mchorajipublica.co.tz,www.mchorajipublica.co.tz,2006,Kidini
+535,Kavishe Press,"Nyumba 259, Uhuru Street",Sombetini,Arusha,Tanzania,+255 63 776 831,info@kavishepress.co.tz,www.kavishepress.co.tz,1973,Elimu
+536,Mbowe Press,"Nyumba 14, Shangani Street",Mjini,Kusini Pemba,Tanzania,+255 77 783 289,info@mbowepress.co.tz,www.mbowepress.co.tz,1978,Huru
+537,Mlenga Publications,"Nyumba 169, Malindi Street",Mkuyuni,Mwanza,Tanzania,+255 71 716 871,info@mlengapublicati.co.tz,www.mlengapublicati.co.tz,2003,Elimu
+538,Mnya Publications,"House 104, Ali Hassan Mwinyi Road",Kijenge,Arusha,Tanzania,+255 75 540 690,info@mnyapublication.co.tz,www.mnyapublication.co.tz,1975,Asilia
+539,Mpeli Press,"House 369, Morogoro Road",Uyole,Mbeya,Tanzania,+255 74 436 233,info@mpelipress.co.tz,www.mpelipress.co.tz,1999,Asilia
+540,Ngatula Publications,"House 109, Nelson Mandela Road",Ngamiani,Tanga,Tanzania,+255 76 995 769,info@ngatulapublicat.co.tz,www.ngatulapublicat.co.tz,2004,Asilia
+541,Mmbando Press,"House 134, Shangani Street",Mjini,Rukwa,Tanzania,+255 65 140 338,info@mmbandopress.co.tz,www.mmbandopress.co.tz,2005,Huru
+542,Chombo Press,"Nyumba 307, Vuga Street",Mjini,Geita,Tanzania,+255 74 424 298,info@chombopress.co.tz,www.chombopress.co.tz,2020,Kiufundi
+543,Mwansasu Press,"Nyumba 468, Tazara Road",Mjini,Songwe,Tanzania,+255 71 302 963,info@mwansasupress.co.tz,www.mwansasupress.co.tz,1964,Elimu
+544,Mwamakula Press,"House 265, Makongoro Road",Mjini,Kagera,Tanzania,+255 71 159 561,info@mwamakulapress.co.tz,www.mwamakulapress.co.tz,1999,Huru
+545,Mkumbukwa Publications,"House 9, India Street",Mjini,Shinyanga,Tanzania,+255 69 407 815,info@mkumbukwapublic.co.tz,www.mkumbukwapublic.co.tz,1978,Kidini
+546,Zitto Press,"House 369, Bagamoyo Road",Mlandege,Iringa,Tanzania,+255 69 471 451,info@zittopress.co.tz,www.zittopress.co.tz,2009,Huru
+547,Mnazi Publications,"House 186, Kisutu Street",Gulioni,Zanzibar,Tanzania,+255 77 807 441,info@mnazipublicatio.co.tz,www.mnazipublicatio.co.tz,1985,Watoto
+548,Mzizima Publications,"House 64, Oysterbay Drive",Mjini,Mtwara,Tanzania,+255 63 803 142,info@mzizimapublicat.co.tz,www.mzizimapublicat.co.tz,1963,Hadithi
+549,Mlenga Publications,"Nyumba 204, Tazara Road",Mjini,Shinyanga,Tanzania,+255 71 852 121,info@mlengapublicati.co.tz,www.mlengapublicati.co.tz,1996,Kidini
+550,Shirima Publications,"Nyumba 394, Tazara Road",Mjini,Kusini Unguja,Tanzania,+255 71 309 879,info@shirimapublicat.co.tz,www.shirimapublicat.co.tz,1992,Elimu
+551,Oysterbay Press,"House 477, Nachingwea Street",Mjini,Lindi,Tanzania,+255 63 550 129,info@oysterbaypress.co.tz,www.oysterbaypress.co.tz,1966,Kiufundi
+552,Mtoni Press,"Nyumba 289, Zimbabwe Street",Mjini,Kagera,Tanzania,+255 65 266 766,info@mtonipress.co.tz,www.mtonipress.co.tz,1988,Kidini
+553,Kiwango Press,"House 21, Ghana Road",Mjini,Kaskazini Unguja,Tanzania,+255 61 709 752,info@kiwangopress.co.tz,www.kiwangopress.co.tz,2006,Huru
+554,Kapinga Press,"Nyumba 90, Jamhuri Street",Mjini,Tabora,Tanzania,+255 67 939 920,info@kapingapress.co.tz,www.kapingapress.co.tz,1964,Kiufundi
+555,Kahama Publications,"Nyumba 123, Vuga Street",Uhuru,Dodoma,Tanzania,+255 66 536 134,info@kahamapublicati.co.tz,www.kahamapublicati.co.tz,2020,Watoto
+556,Mbezi Press,"Nyumba 261, Shangani Street",Mjini,Kusini Unguja,Tanzania,+255 75 710 703,info@mbezipress.co.tz,www.mbezipress.co.tz,1961,Kidini
+557,Kisutu Publications,"House 210, New Mkunazini Street",Mjini,Simiyu,Tanzania,+255 76 855 218,info@kisutupublicati.co.tz,www.kisutupublicati.co.tz,1982,Watoto
+558,Kijiji Press,"House 438, Kijitonyama Street",Chumbageni,Tanga,Tanzania,+255 69 554 139,info@kijijipress.co.tz,www.kijijipress.co.tz,1990,Kiufundi
+559,Mnjokava Press,"Nyumba 58, Lumumba Street",Upanga,Dar es Salaam,Tanzania,+255 75 216 647,info@mnjokavapress.co.tz,www.mnjokavapress.co.tz,1974,Asilia
+560,Mtalii Press,"House 248, Tazara Road",Mjini,Simiyu,Tanzania,+255 68 656 906,info@mtaliipress.co.tz,www.mtaliipress.co.tz,1976,Watoto
+561,Mikocheni Publications,"Nyumba 414, Mkunguni Street",Kijitonyama,Dar es Salaam,Tanzania,+255 74 382 690,info@mikochenipublic.co.tz,www.mikochenipublic.co.tz,1999,Kiufundi
+562,Mrema Publications,"Nyumba 87, Mapinduzi Road",Mjini,Mjini Magharibi,Tanzania,+255 77 829 352,info@mremapublicatio.co.tz,www.mremapublicatio.co.tz,1972,Kiufundi
+563,Mtolea Press,"Nyumba 78, Shangani Street",Mjini,Geita,Tanzania,+255 76 302 914,info@mtoleapress.co.tz,www.mtoleapress.co.tz,1979,Hadithi
+564,Luvanda Publications,"Nyumba 292, Pugu Road",Mjini,Kusini Pemba,Tanzania,+255 65 561 560,info@luvandapublicat.co.tz,www.luvandapublicat.co.tz,1993,Watoto
+565,Mshonaji Publications,"House 205, Kajificheni Street",Mjini,Mtwara,Tanzania,+255 62 607 915,info@mshonajipublica.co.tz,www.mshonajipublica.co.tz,2016,Hadithi
+566,Mushi Publications,"House 270, Mkunguni Street",Mjini,Njombe,Tanzania,+255 76 377 869,info@mushipublicatio.co.tz,www.mushipublicatio.co.tz,1970,Biashara
+567,Mlalazi Publications,"Nyumba 473, Maktaba Street",Mjini,Kagera,Tanzania,+255 69 387 580,info@mlalazipublicat.co.tz,www.mlalazipublicat.co.tz,1995,Kidini
+568,Kijiji Publications,"House 350, Kijitonyama Street",Maweni,Tanga,Tanzania,+255 61 345 150,info@kijijipublicati.co.tz,www.kijijipublicati.co.tz,1962,Hadithi
+569,Mabibo Publications,"House 420, Sokoine Drive",Mjini,Shinyanga,Tanzania,+255 68 938 810,info@mabibopublicati.co.tz,www.mabibopublicati.co.tz,2013,Biashara
+570,Msimamizi Publications,"Nyumba 373, Rubya Road",Mjini,Singida,Tanzania,+255 78 621 565,info@msimamizipublic.co.tz,www.msimamizipublic.co.tz,1974,Asilia
+571,Mwandosya Press,"House 197, Haile Selassie Road",Mjini,Shinyanga,Tanzania,+255 71 569 740,info@mwandosyapress.co.tz,www.mwandosyapress.co.tz,2012,Biashara
+572,Tandale Publications,"Nyumba 446, Morogoro Road",Kigamboni,Dar es Salaam,Tanzania,+255 71 756 567,info@tandalepublicat.co.tz,www.tandalepublicat.co.tz,1962,Hadithi
+573,Mwimbaji Publications,"House 163, Mandela Road",Mlandege,Iringa,Tanzania,+255 69 464 282,info@mwimbajipublica.co.tz,www.mwimbajipublica.co.tz,2005,Elimu
+574,Sheshe Publications,"Nyumba 402, Mandela Road",Mjini,Mara,Tanzania,+255 66 907 385,info@sheshepublicati.co.tz,www.sheshepublicati.co.tz,2017,Asilia
+575,Mswahili Press,"House 211, Tazara Road",Chwaka,Zanzibar,Tanzania,+255 78 990 792,info@mswahilipress.co.tz,www.mswahilipress.co.tz,2007,Elimu
+576,Kahindo Press,"House 171, Sokoine Drive",Mjini,Singida,Tanzania,+255 77 805 337,info@kahindopress.co.tz,www.kahindopress.co.tz,1967,Hadithi
+577,Nditi Publications,"House 62, Julius Nyerere Drive",Mjini,Kaskazini Pemba,Tanzania,+255 61 554 367,info@nditipublicatio.co.tz,www.nditipublicatio.co.tz,2010,Elimu
+578,Mmbando Publications,"House 78, India Street",Mjini,Simiyu,Tanzania,+255 65 231 316,info@mmbandopublicat.co.tz,www.mmbandopublicat.co.tz,1982,Biashara
+579,Mwijage Publications,"House 139, Kajificheni Street",Mabatini,Mbeya,Tanzania,+255 77 442 443,info@mwijagepublicat.co.tz,www.mwijagepublicat.co.tz,1970,Biashara
+580,Kisutu Publications,"Nyumba 81, Vuga Street",Tegeta,Dar es Salaam,Tanzania,+255 76 662 905,info@kisutupublicati.co.tz,www.kisutupublicati.co.tz,1969,Elimu
+581,Mkumbukwa Publications,"House 297, Mkwepu Street",Mjini,Kaskazini Unguja,Tanzania,+255 65 114 827,info@mkumbukwapublic.co.tz,www.mkumbukwapublic.co.tz,1964,Hadithi
+582,Temeke Press,"Nyumba 161, Tazara Road",Mjini,Lindi,Tanzania,+255 74 834 971,info@temekepress.co.tz,www.temekepress.co.tz,2023,Kiufundi
+583,Mshonaji Publications,"Nyumba 87, Mwalimu Nyerere Road",Mjini,Lindi,Tanzania,+255 74 151 687,info@mshonajipublica.co.tz,www.mshonajipublica.co.tz,2010,Hadithi
+584,Ilala Press,"House 291, Egypt Road",Mjini,Mtwara,Tanzania,+255 71 600 886,info@ilalapress.co.tz,www.ilalapress.co.tz,1998,Elimu
+585,Mollel Press,"Nyumba 367, Nelson Mandela Road",Chumbageni,Tanga,Tanzania,+255 71 452 344,info@mollelpress.co.tz,www.mollelpress.co.tz,1999,Kiufundi
+586,Mwalongo Press,"Nyumba 65, Mwalimu Nyerere Road",Mjini,Singida,Tanzania,+255 63 877 783,info@mwalongopress.co.tz,www.mwalongopress.co.tz,1980,Asilia
+587,Mhando Press,"Nyumba 35, Rubya Road",Mjini,Kigoma,Tanzania,+255 69 278 261,info@mhandopress.co.tz,www.mhandopress.co.tz,2007,Hadithi
+588,Kuoko Publications,"House 406, Mirambo Street",Mjini,Mjini Magharibi,Tanzania,+255 74 105 794,info@kuokopublicatio.co.tz,www.kuokopublicatio.co.tz,1997,Kidini
+589,Mchoro Press,"House 275, Tazara Road",Mjini,Lindi,Tanzania,+255 66 734 620,info@mchoropress.co.tz,www.mchoropress.co.tz,2005,Asilia
+590,Ngatuni Publications,"House 340, Morogoro Road",Mjini,Kusini Unguja,Tanzania,+255 76 349 252,info@ngatunipublicat.co.tz,www.ngatunipublicat.co.tz,1978,Kidini
+591,Ununio Publications,"House 497, Vuga Street",Uyole,Mbeya,Tanzania,+255 75 310 210,info@ununiopublicati.co.tz,www.ununiopublicati.co.tz,2010,Watoto
+592,Mkapa Press,"House 184, Mkwepu Street",Mjini,Kigoma,Tanzania,+255 75 804 278,info@mkapapress.co.tz,www.mkapapress.co.tz,2009,Asilia
+593,Mwamakula Publications,"Nyumba 365, Sokoine Drive",Tegeta,Dar es Salaam,Tanzania,+255 76 664 407,info@mwamakulapublic.co.tz,www.mwamakulapublic.co.tz,1992,Hadithi
+594,Mtoni Press,"House 271, Lugalo Street",Kimandolu,Arusha,Tanzania,+255 65 862 264,info@mtonipress.co.tz,www.mtonipress.co.tz,1998,Kiufundi
+595,Mabibo Publications,"Nyumba 433, Tandamti Street",Mjini,Kagera,Tanzania,+255 65 942 227,info@mabibopublicati.co.tz,www.mabibopublicati.co.tz,2019,Biashara
+596,Kahama Publications,"Nyumba 36, Mapinduzi Road",Mjini,Mjini Magharibi,Tanzania,+255 66 802 423,info@kahamapublicati.co.tz,www.kahamapublicati.co.tz,1973,Watoto
+597,Oysterbay Publications,"House 206, Malindi Street",Mjini,Kusini Unguja,Tanzania,+255 69 351 320,info@oysterbaypublic.co.tz,www.oysterbaypublic.co.tz,2005,Kiufundi
+598,Kipenzi Publications,"House 2, Tazara Road",Kipawa,Dar es Salaam,Tanzania,+255 71 736 875,info@kipenzipublicat.co.tz,www.kipenzipublicat.co.tz,1961,Kiufundi
+599,Ngowi Publications,"House 196, Bagamoyo Road",Mjini,Kaskazini Pemba,Tanzania,+255 76 432 752,info@ngowipublicatio.co.tz,www.ngowipublicatio.co.tz,2012,Watoto
+600,Ngatuni Publications,"House 263, Uhuru Street",Mjini,Kaskazini Unguja,Tanzania,+255 66 161 615,info@ngatunipublicat.co.tz,www.ngatunipublicat.co.tz,1969,Asilia

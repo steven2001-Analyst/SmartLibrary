@@ -1,0 +1,81 @@
+category_id,category_name,description,parent_category_id,section_code,shelf_range,total_books
+1,Hadithi,Vitabu vinavyohusiana na hadithi,,SEK-623,R30-S25,0
+2,Asilia,Vitabu vinavyohusiana na asilia,,SEK-524,B31-W41,0
+3,Sayansi ya Ubunifu,Vitabu vinavyohusiana na sayansi ya ubunifu,,SEK-563,V34-X23,0
+4,Fantasy,Vitabu vinavyohusiana na fantasy,,SEK-649,V1-P29,0
+5,Siri,Vitabu vinavyohusiana na siri,,SEK-354,Y5-Y13,0
+6,Vichekesho,Vitabu vinavyohusiana na vichekesho,,SEK-383,H42-L8,0
+7,Mapenzi,Vitabu vinavyohusiana na mapenzi,,SEK-576,H14-K40,0
+8,Wasifu,Vitabu vinavyohusiana na wasifu,,SEK-399,U24-P40,0
+9,Historia,Vitabu vinavyohusiana na historia,,SEK-232,B23-D39,0
+10,Sayansi,Vitabu vinavyohusiana na sayansi,,SEK-616,Y41-Z31,0
+11,Teknolojia,Vitabu vinavyohusiana na teknolojia,,SEK-102,F23-T4,0
+12,Hesabu,Vitabu vinavyohusiana na hesabu,6,SEK-789,C11-U42,0
+13,Fizikia,Vitabu vinavyohusiana na fizikia,,SEK-792,T8-D35,0
+14,Kemia,Vitabu vinavyohusiana na kemia,1,SEK-138,R31-T3,0
+15,Baiolojia,Vitabu vinavyohusiana na baiolojia,,SEK-489,J48-W13,0
+16,Sayansi ya Kompyuta,Vitabu vinavyohusiana na sayansi ya kompyuta,,SEK-565,Z40-W2,0
+17,Uhandisi,Vitabu vinavyohusiana na uhandisi,,SEK-206,D38-D6,0
+18,Tiba,Vitabu vinavyohusiana na tiba,,SEK-275,W35-O48,0
+19,Sheria,Vitabu vinavyohusiana na sheria,,SEK-932,P8-B43,0
+20,Biashara,Vitabu vinavyohusiana na biashara,,SEK-130,M37-Y28,0
+21,Uchumi,Vitabu vinavyohusiana na uchumi,2,SEK-473,P49-L46,0
+22,Saikolojia,Vitabu vinavyohusiana na saikolojia,,SEK-571,P11-Q37,0
+23,Falsafa,Vitabu vinavyohusiana na falsafa,,SEK-392,O20-U7,0
+24,Dini,Vitabu vinavyohusiana na dini,,SEK-464,I36-Q23,0
+25,Sanaa,Vitabu vinavyohusiana na sanaa,,SEK-758,F20-V27,0
+26,Muziki,Vitabu vinavyohusiana na muziki,,SEK-836,Y42-I36,0
+27,Upigaji Picha,Vitabu vinavyohusiana na upigaji picha,22,SEK-766,H20-D42,0
+28,Usanifu Majengo,Vitabu vinavyohusiana na usanifu majengo,,SEK-807,C31-P1,0
+29,Ushairi,Vitabu vinavyohusiana na ushairi,,SEK-472,H2-Q16,0
+30,Tamthilia,Vitabu vinavyohusiana na tamthilia,,SEK-119,U14-Y39,0
+31,Watoto,Vitabu vinavyohusiana na watoto,,SEK-116,T38-Y31,0
+32,Vijana,Vitabu vinavyohusiana na vijana,,SEK-125,L8-M1,0
+33,Vitabu vya Picha,Vitabu vinavyohusiana na vitabu vya picha,14,SEK-506,L46-C7,0
+34,Riwaya,Vitabu vinavyohusiana na riwaya,,SEK-358,B21-C6,0
+35,Safari,Vitabu vinavyohusiana na safari,21,SEK-464,G48-O13,0
+36,Upishi,Vitabu vinavyohusiana na upishi,,SEK-686,C7-B13,0
+37,Afya,Vitabu vinavyohusiana na afya,20,SEK-118,D10-V16,0
+38,Msaada Kibinafsi,Vitabu vinavyohusiana na msaada kibinafsi,,SEK-427,P20-M2,0
+39,Elimu,Vitabu vinavyohusiana na elimu,,SEK-426,V29-E43,0
+40,Rejea,Vitabu vinavyohusiana na rejea,,SEK-904,H21-R36,0
+41,Kamusi,Vitabu vinavyohusiana na kamusi,,SEK-110,C9-A6,0
+42,Atlas,Vitabu vinavyohusiana na atlas,,SEK-413,W11-Z22,0
+43,Jarida,Vitabu vinavyohusiana na jarida,,SEK-985,V23-B15,0
+44,Gazeti,Vitabu vinavyohusiana na gazeti,36,SEK-542,U23-Q12,0
+45,Kitabu cha Sauti,Vitabu vinavyohusiana na kitabu cha sauti,,SEK-148,Z43-P18,0
+46,Kitabu cha Kidijitali,Vitabu vinavyohusiana na kitabu cha kidijitali,35,SEK-980,Z12-A10,0
+47,Vitabu Adimu,Vitabu vinavyohusiana na vitabu adimu,,SEK-603,Z45-Y50,0
+48,Historia ya Ndani,Vitabu vinavyohusiana na historia ya ndani,6,SEK-402,W45-D40,0
+49,Nasaba,Vitabu vinavyohusiana na nasaba,,SEK-232,J6-D35,0
+50,Lugha za Kigeni,Vitabu vinavyohusiana na lugha za kigeni,,SEK-184,W34-X13,0
+51,Uchambuzi wa Fasihi,Vitabu vinavyohusiana na uchambuzi wa fasihi,,SEK-576,X22-U27,0
+52,Jamiologia,Vitabu vinavyohusiana na jamiologia,,SEK-831,E16-C24,0
+53,Anthropolojia,Vitabu vinavyohusiana na anthropolojia,35,SEK-877,P46-X34,0
+54,Sayansi ya Siasa,Vitabu vinavyohusiana na sayansi ya siasa,,SEK-421,C38-J49,0
+55,Sayansi ya Mazingira,Vitabu vinavyohusiana na sayansi ya mazingira,30,SEK-837,W40-U5,0
+56,Astronomia,Vitabu vinavyohusiana na astronomia,,SEK-327,I9-T21,0
+57,Jiologia,Vitabu vinavyohusiana na jiologia,,SEK-691,C26-F10,0
+58,Baiolojia ya Baharini,Vitabu vinavyohusiana na baiolojia ya baharini,27,SEK-368,T13-H1,0
+59,Tiba ya Wanyama,Vitabu vinavyohusiana na tiba ya wanyama,,SEK-836,D43-Y13,0
+60,Kilimo,Vitabu vinavyohusiana na kilimo,,SEK-801,Z42-S6,0
+61,Bustani,Vitabu vinavyohusiana na bustani,,SEK-172,V49-J14,0
+62,Michezo,Vitabu vinavyohusiana na michezo,,SEK-237,F50-V20,0
+63,Burudani,Vitabu vinavyohusiana na burudani,,SEK-475,A12-C41,0
+64,Ufundi,Vitabu vinavyohusiana na ufundi,,SEK-715,Q48-Z14,0
+65,Jenga Mwenyewe,Vitabu vinavyohusiana na jenga mwenyewe,38,SEK-567,V7-Z1,0
+66,Malezi,Vitabu vinavyohusiana na malezi,,SEK-543,W9-S27,0
+67,Wanyama Kipenzi,Vitabu vinavyohusiana na wanyama kipenzi,,SEK-899,C6-Q49,0
+68,Mitindo,Vitabu vinavyohusiana na mitindo,,SEK-332,U25-D38,0
+69,Filimu,Vitabu vinavyohusiana na filimu,6,SEK-958,W9-T30,0
+70,Tamasha,Vitabu vinavyohusiana na tamasha,,SEK-773,T37-K18,0
+71,Ngoma,Vitabu vinavyohusiana na ngoma,,SEK-983,S42-C2,0
+72,Hadithi za Kale,Vitabu vinavyohusiana na hadithi za kale,,SEK-418,I11-K26,0
+73,Uchawi,Vitabu vinavyohusiana na uchawi,63,SEK-695,E48-B11,0
+74,Uhalifu Kweli,Vitabu vinavyohusiana na uhalifu kweli,9,SEK-936,R29-L17,0
+75,Kijeshi,Vitabu vinavyohusiana na kijeshi,,SEK-142,W45-H7,0
+76,Baharini,Vitabu vinavyohusiana na baharini,71,SEK-158,W25-L36,0
+77,Ndege,Vitabu vinavyohusiana na ndege,,SEK-342,U40-H19,0
+78,Anga,Vitabu vinavyohusiana na anga,,SEK-172,N26-L49,0
+79,Robotiki,Vitabu vinavyohusiana na robotiki,,SEK-381,I47-T9,0
+80,Akili Bandia,Vitabu vinavyohusiana na akili bandia,,SEK-168,I6-V42,0
